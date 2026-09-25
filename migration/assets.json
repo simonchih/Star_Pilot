@@ -1,0 +1,282 @@
+[
+  {
+    "archive": "data.rpa",
+    "original": "bgstar.jpg",
+    "destination": "game/images/bgstar.jpg",
+    "bytes": 335278,
+    "image": true,
+    "sha256": "9d239549979524cf416a530975e99b5e488e1ef4a44f17d4660e4e8e8af54a0d"
+  },
+  {
+    "archive": "data.rpa",
+    "original": "c1.png",
+    "destination": "game/images/c1.png",
+    "bytes": 44946,
+    "image": true,
+    "sha256": "c84f95ab7add6c0d77b091f0e031bfd106d005dee580296bdcac18b0e0c39654"
+  },
+  {
+    "archive": "data.rpa",
+    "original": "c2.png",
+    "destination": "game/images/c2.png",
+    "bytes": 40791,
+    "image": true,
+    "sha256": "bec8dd334e7c4e0f652a5b008fa1be648949448572ad5a47c893d21a36c824cf"
+  },
+  {
+    "archive": "data.rpa",
+    "original": "c3.png",
+    "destination": "game/images/c3.png",
+    "bytes": 54629,
+    "image": true,
+    "sha256": "9257429824e5b30caca5a20a06cb50fd3eb011d99a20b2621b0e0b45a696b7d1"
+  },
+  {
+    "archive": "data.rpa",
+    "original": "c4.png",
+    "destination": "game/images/c4.png",
+    "bytes": 43606,
+    "image": true,
+    "sha256": "b031302c83a92b1fecb61b4b7ece8096bc82abc29c8bf0c3e797ed3af3da7590"
+  },
+  {
+    "archive": "data.rpa",
+    "original": "chara1AL.png",
+    "destination": "game/images/chara1AL.png",
+    "bytes": 192963,
+    "image": true,
+    "sha256": "5c3f1841554ccc93ad7ce43ffcd70588838705c9d7b852497edbc3badc7dee63"
+  },
+  {
+    "archive": "data.rpa",
+    "original": "chara1BU0.png",
+    "destination": "game/images/chara1BU0.png",
+    "bytes": 122594,
+    "image": true,
+    "sha256": "316d4ad1483fac7b593bb0ad38e313f8bc67523f76671ddf9c1771e7def9544d"
+  },
+  {
+    "archive": "data.rpa",
+    "original": "chara1BU1.png",
+    "destination": "game/images/chara1BU1.png",
+    "bytes": 122365,
+    "image": true,
+    "sha256": "07fe7913d8c67b7ace79050b707eca1de813a0c25ed7f7004046939b602c7428"
+  },
+  {
+    "archive": "data.rpa",
+    "original": "chara1BU2.png",
+    "destination": "game/images/chara1BU2.png",
+    "bytes": 123045,
+    "image": true,
+    "sha256": "4d02dfc86bd574a16fb151f915e347104d8097997e94d64c529dc50557bfc9d3"
+  },
+  {
+    "archive": "data.rpa",
+    "original": "chara1BU3.png",
+    "destination": "game/images/chara1BU3.png",
+    "bytes": 122463,
+    "image": true,
+    "sha256": "250a0c382435275975b54eb7fafc2b39836bd2616555ce0998b2a13be1e85317"
+  },
+  {
+    "archive": "data.rpa",
+    "original": "chara2AL.png",
+    "destination": "game/images/chara2AL.png",
+    "bytes": 157433,
+    "image": true,
+    "sha256": "12c7445e657911e4665f5210b178c01081999f14e737ab0a368db2ee16e28a82"
+  },
+  {
+    "archive": "data.rpa",
+    "original": "chara2BU.png",
+    "destination": "game/images/chara2BU.png",
+    "bytes": 116765,
+    "image": true,
+    "sha256": "b87c8e925696a70d33b3cd5fd11a25107d919c97a1ed68a64a3d36414892a72d"
+  },
+  {
+    "archive": "data.rpa",
+    "original": "chara3AL.png",
+    "destination": "game/images/chara3AL.png",
+    "bytes": 194873,
+    "image": true,
+    "sha256": "db46d18100e2a0a2d193102017dd829b7a1375f7b1236e0a4818b38452dcb062"
+  },
+  {
+    "archive": "data.rpa",
+    "original": "chara3BU.png",
+    "destination": "game/images/chara3BU.png",
+    "bytes": 151705,
+    "image": true,
+    "sha256": "aa8706e01bd49daff3aa395d518b1639a8b0de16c0a043db0fa45d815ebb5a66"
+  },
+  {
+    "archive": "data.rpa",
+    "original": "chara4AL.png",
+    "destination": "game/images/chara4AL.png",
+    "bytes": 188160,
+    "image": true,
+    "sha256": "39fb7714cfe3d1bc8e4b76e04623c995d382fe402a6a91f7b144299ce08199b5"
+  },
+  {
+    "archive": "data.rpa",
+    "original": "chara4BU.png",
+    "destination": "game/images/chara4BU.png",
+    "bytes": 146109,
+    "image": true,
+    "sha256": "56b155c9519a4b17c3bb8b1463f354028830039cd19e0585d81d085ee010d877"
+  },
+  {
+    "archive": "data.rpa",
+    "original": "earth.jpg",
+    "destination": "game/images/earth.jpg",
+    "bytes": 355939,
+    "image": true,
+    "sha256": "84e775e85c7255233e4c75670083f00301bc16d150f0f7957eb358227bd31256"
+  },
+  {
+    "archive": "data.rpa",
+    "original": "h55.mp3",
+    "destination": "game/h55.mp3",
+    "bytes": 1223824,
+    "image": false,
+    "sha256": "d8cdb8bda30c20030ae12af8a26df609bdff6e0a3dc6e224af867c0b7286e2df"
+  },
+  {
+    "archive": "data.rpa",
+    "original": "hf07.mp3",
+    "destination": "game/hf07.mp3",
+    "bytes": 1828537,
+    "image": false,
+    "sha256": "44c36e2e9cead54b5480c6e82d80890ed32949344726852eb90232e7e8928a2e"
+  },
+  {
+    "archive": "data.rpa",
+    "original": "p1.jpg",
+    "destination": "game/images/p1.jpg",
+    "bytes": 156569,
+    "image": true,
+    "sha256": "a080de326c5ed009c4a49ac0132a3ae20781c46b3a1d08ad47d38ff832e4c590"
+  },
+  {
+    "archive": "data.rpa",
+    "original": "p10.jpg",
+    "destination": "game/images/p10.jpg",
+    "bytes": 552924,
+    "image": true,
+    "sha256": "2a286133f336616455909b0b0771ab7476beff01cea68b42c2a407cadd506f83"
+  },
+  {
+    "archive": "data.rpa",
+    "original": "p11.jpg",
+    "destination": "game/images/p11.jpg",
+    "bytes": 287166,
+    "image": true,
+    "sha256": "924baab581d31fff49fb299a28a2660308daec4d9c423551c87936bff72ef6c4"
+  },
+  {
+    "archive": "data.rpa",
+    "original": "p12.jpg",
+    "destination": "game/images/p12.jpg",
+    "bytes": 93588,
+    "image": true,
+    "sha256": "6ade0e9430ff8ec23d741b164c7f889ecf953d0fb6326b5cc95e7479d45ad743"
+  },
+  {
+    "archive": "data.rpa",
+    "original": "p13.jpg",
+    "destination": "game/images/p13.jpg",
+    "bytes": 68750,
+    "image": true,
+    "sha256": "b5b7f0059e3bad59455e4cab71b44d97448b233bb8a19631668c6d6379f52f98"
+  },
+  {
+    "archive": "data.rpa",
+    "original": "p2.jpg",
+    "destination": "game/images/p2.jpg",
+    "bytes": 433934,
+    "image": true,
+    "sha256": "b036321bd07419340dea65a920c852cecfc10c44c1b1936cb01499da0d8a7c27"
+  },
+  {
+    "archive": "data.rpa",
+    "original": "p3.jpg",
+    "destination": "game/images/p3.jpg",
+    "bytes": 165823,
+    "image": true,
+    "sha256": "8f53108058abc7d649f0d27e2dd08b212d01e2449542981ad9a4b202921b819c"
+  },
+  {
+    "archive": "data.rpa",
+    "original": "p4.jpg",
+    "destination": "game/images/p4.jpg",
+    "bytes": 127599,
+    "image": true,
+    "sha256": "9b01b9a4f9a918e20110554b66824f7675b57b0c609ac3559ad10b481a28931b"
+  },
+  {
+    "archive": "data.rpa",
+    "original": "p5.jpg",
+    "destination": "game/images/p5.jpg",
+    "bytes": 45214,
+    "image": true,
+    "sha256": "823651b61daa58d1ba68a8b1c1eeb84e9d5676efe8f48003385455bab87c53fc"
+  },
+  {
+    "archive": "data.rpa",
+    "original": "p6.jpeg",
+    "destination": "game/images/p6.jpeg",
+    "bytes": 368264,
+    "image": true,
+    "sha256": "2d324f2d6d12956f9b7a9acf6aab8e3be9794f9b4b26390ffa1736221ac6d91a"
+  },
+  {
+    "archive": "data.rpa",
+    "original": "p7.jpg",
+    "destination": "game/images/p7.jpg",
+    "bytes": 187975,
+    "image": true,
+    "sha256": "cb3821c5106507e7135d9977b0b0bbae14a323ff1fe4d83936c8d345f5f687eb"
+  },
+  {
+    "archive": "data.rpa",
+    "original": "p8.jpg",
+    "destination": "game/images/p8.jpg",
+    "bytes": 168398,
+    "image": true,
+    "sha256": "f2e282a5bc5cdf8225f39df93ab740066ce18a5819ede719cb02d25e7d11370a"
+  },
+  {
+    "archive": "data.rpa",
+    "original": "p9.jpg",
+    "destination": "game/images/p9.jpg",
+    "bytes": 104652,
+    "image": true,
+    "sha256": "99fba875e6b2b8e4aa5c4e76821ffa32c649dda0933018d716fadf77fe159156"
+  },
+  {
+    "archive": "data.rpa",
+    "original": "paris.jpg",
+    "destination": "game/images/paris.jpg",
+    "bytes": 1832,
+    "image": true,
+    "sha256": "9fd640f9e7309827b12ce5d7c44c214d0f268778898ce85dc7979a1b53528c54"
+  },
+  {
+    "archive": "data.rpa",
+    "original": "star.png",
+    "destination": "game/images/star.png",
+    "bytes": 4306,
+    "image": true,
+    "sha256": "cdee30ace15f98f26856d8ec946cd6f3d1f3e0e945c13d21aa04c50dd3b5a787"
+  },
+  {
+    "archive": "data.rpa",
+    "original": "u1.jpg",
+    "destination": "game/images/u1.jpg",
+    "bytes": 572557,
+    "image": true,
+    "sha256": "c66d970cde15c72b302a87d6b5c3f6929170bb3bec8785709a3b3dba44f1adbb"
+  }
+]
