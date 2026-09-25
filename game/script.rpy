@@ -11,18 +11,18 @@ define captain = Character("iname", dynamic=True)
 
 #define e = Character('Emma', color="#c8ffc8")
 define e = Character('Emma', color="#c8ffc8",
-    window_left_padding=200,show_side_image=Image("images/c1.png", xalign=0.0, yalign=1.0))
+    window_left_padding=192, show_side_image=crew_portrait("images/c1.png"))
 define e1 = Character('Emma', color="#c8ffc8",
-    window_left_padding=260,show_side_image=Image("images/chara1BU0.png", xalign=0.0, yalign=1.0))
+    window_left_padding=192, show_side_image=crew_portrait("images/c1.png"))
 #define m = Character('Mary', color="f55645")
 define m = Character('Mary', color="f55645",
-    window_left_padding=200,show_side_image=Image("images/c2.png", xalign=0.02, yalign=1.0))
+    window_left_padding=192, show_side_image=crew_portrait("images/c2.png"))
 #define s  = Character('Selena', color = "8fc88f")
 define s  = Character('Selena', color = "8fc88f",
-     window_left_padding=200,show_side_image=Image("images/c3.png", xalign=0.0, yalign=1.0))
+     window_left_padding=192, show_side_image=crew_portrait("images/c3.png"))
 #define j = Character('Jamy', color = "1393ec")
 define j = Character('Jamy', color = "1393ec",
-    window_left_padding=200,show_side_image=Image("images/c4.png", xalign=0.02, yalign=1.0))
+    window_left_padding=192, show_side_image=crew_portrait("images/c4.png"))
 
 init:
     $ style.default.font = "wqy-zenhei.ttc"
@@ -47,27 +47,27 @@ init python:
             # a given speed have the same displayable. We render that
             # displayable once, and cache the result.
 
-            d = Transform("images/star.png", zoom=.02)
+            d = Transform(Transform("images/star.png", xysize=(50, 50)), zoom=.02)
             for i in range(0, 50):
                 self.add(d, 20)
 
-            d = Transform("images/star.png", zoom=.025)
+            d = Transform(Transform("images/star.png", xysize=(50, 50)), zoom=.025)
             for i in range(0, 25):
                 self.add(d, 80)
 
-            d = Transform("images/star.png", zoom=.05)
+            d = Transform(Transform("images/star.png", xysize=(50, 50)), zoom=.05)
             for i in range(0, 25):
                 self.add(d, 160)
 
-            d = Transform("images/star.png", zoom=.075)
+            d = Transform(Transform("images/star.png", xysize=(50, 50)), zoom=.075)
             for i in range(0, 25):
                 self.add(d, 320)
 
-            d = Transform("images/star.png", zoom=.1)
+            d = Transform(Transform("images/star.png", xysize=(50, 50)), zoom=.1)
             for i in range(0, 25):
                 self.add(d, 640)
 
-            d = Transform("images/star.png", zoom=.125)
+            d = Transform(Transform("images/star.png", xysize=(50, 50)), zoom=.125)
             for i in range(0, 25):
                 self.add(d, 1280)
             
@@ -142,56 +142,56 @@ init python:
         l = ['飯', '麵', '東粉', '麵線', '三明治', '河粉', '漢堡', '鍋']
         return renpy.random.choice(f)+renpy.random.choice(m)+renpy.random.choice(l)
         
-image bg universe = "images/u1.jpg"
-image bg p1 ="images/p1.jpg"
-image bg p2 ="images/p2.jpg"
-image bg p3 ="images/p3.jpg"
-image bg p4 ="images/p4.jpg"
-image bg p5 ="images/p5.jpg"
-image bg p6 ="images/p6.jpeg"
-image bg p7 ="images/p7.jpg"
-image bg p8 ="images/p8.jpg"
-image bg p9 ="images/p9.jpg"
-image bg p10 ="images/p10.jpg"
-image bg p11 ="images/p11.jpg"
-image bg p12 ="images/p12.jpg"
-image bg p13 ="images/p13.jpg"
-image bg earth = "images/earth.jpg"
-image bg zerg  = "images/zerg.jpg"
-image bg zerg2 = "images/zerg2.png"
-image bg blackh = "images/blackh.png"
-image bg casino = "images/casino.png"
-image bg ap1  = "images/ap1.png"
-image bg ap2  = "images/ap2.png"
-image bg ap3  = "images/ap3.png"
-image bg ap4  = "images/ap4.png"
-image bg ap5  = "images/ap5.png"
-image bg ap6  = "images/ap6.png"
-image bg ap7  = "images/ap7.png"
-image bg ap8  = "images/ap8.png"
-image bg ap9  = "images/ap9.png"
-image bg ap10  = "images/ap10.png"
-image bg ap11  = "images/ap11.png"
-image bg ap12  = "images/ap12.png"
-image bg ap13  = "images/ap13.png"
-image bg ap14  = "images/ap14.png"
-image bg ap15  = "images/ap15.png"
-image bg ap16  = "images/ap16.png"
-image bg ap17  = "images/ap17.png"
-image bg ac1   = "images/ac1.png"
-image bg ac2   = "images/ac2.png"
-image bg ac3   = "images/ac3.png"
-image girl1 all= Transform("images/chara1AL.png", zoom=0.65)
-image girl1 normal="images/chara1BU0.png"
-image girl1 angry="images/chara1BU1.png"
-image girl1 sad="images/chara1BU2.png"
-image girl1 happy="images/chara1BU3.png"
-image girl2 normal ="images/chara2BU.png"
-image girl2 all=  Transform("images/chara2AL.png", zoom=0.65)
-image girl3 normal="images/chara3BU.png"
-image girl3 all=  Transform("images/chara3AL.png", zoom=0.65)
-image girl4 normal="images/chara4BU.png"
-image girl4 all=  Transform("images/chara4AL.png", zoom=0.65)
+image bg universe = Transform("images/u1.jpg", xysize=(800, 600))
+image bg p1 = Transform("images/p1.jpg", xysize=(800, 600))
+image bg p2 = Transform("images/p2.jpg", xysize=(800, 600))
+image bg p3 = Transform("images/p3.jpg", xysize=(800, 600))
+image bg p4 = Transform("images/p4.jpg", xysize=(800, 600))
+image bg p5 = Transform("images/p5.jpg", xysize=(800, 600))
+image bg p6 = Transform("images/p6.jpeg", xysize=(800, 600))
+image bg p7 = Transform("images/p7.jpg", xysize=(800, 600))
+image bg p8 = Transform("images/p8.jpg", xysize=(800, 600))
+image bg p9 = Transform("images/p9.jpg", xysize=(800, 600))
+image bg p10 = Transform("images/p10.jpg", xysize=(800, 600))
+image bg p11 = Transform("images/p11.jpg", xysize=(800, 600))
+image bg p12 = Transform("images/p12.jpg", xysize=(800, 600))
+image bg p13 = Transform("images/p13.jpg", xysize=(800, 600))
+image bg earth = Transform("images/earth.jpg", xysize=(800, 600))
+image bg zerg  = Transform("images/zerg.jpg", xysize=(800, 600))
+image bg zerg2 = Transform("images/zerg2.png", xysize=(800, 600))
+image bg blackh = Transform("images/blackh.png", xysize=(800, 600))
+image bg casino = Transform("images/casino.png", xysize=(800, 600))
+image bg ap1  = Transform("images/ap1.png", xysize=(800, 600))
+image bg ap2  = Transform("images/ap2.png", xysize=(800, 600))
+image bg ap3  = Transform("images/ap3.png", xysize=(800, 600))
+image bg ap4  = Transform("images/ap4.png", xysize=(800, 600))
+image bg ap5  = Transform("images/ap5.png", xysize=(800, 600))
+image bg ap6  = Transform("images/ap6.png", xysize=(800, 600))
+image bg ap7  = Transform("images/ap7.png", xysize=(800, 600))
+image bg ap8  = Transform("images/ap8.png", xysize=(800, 600))
+image bg ap9  = Transform("images/ap9.png", xysize=(800, 600))
+image bg ap10  = Transform("images/ap10.png", xysize=(800, 600))
+image bg ap11  = Transform("images/ap11.png", xysize=(800, 600))
+image bg ap12  = Transform("images/ap12.png", xysize=(800, 600))
+image bg ap13  = Transform("images/ap13.png", xysize=(800, 600))
+image bg ap14  = Transform("images/ap14.png", xysize=(800, 600))
+image bg ap15  = Transform("images/ap15.png", xysize=(800, 600))
+image bg ap16  = Transform("images/ap16.png", xysize=(800, 600))
+image bg ap17  = Transform("images/ap17.png", xysize=(800, 600))
+image bg ac1   = Transform("images/ac1.png", xysize=(800, 600))
+image bg ac2   = Transform("images/ac2.png", xysize=(800, 600))
+image bg ac3   = Transform("images/ac3.png", xysize=(800, 600))
+image girl1 all= crew_sprite("images/chara1AL.png")
+image girl1 normal= crew_sprite("images/chara1BU0.png")
+image girl1 angry= crew_sprite("images/chara1BU1.png")
+image girl1 sad= crew_sprite("images/chara1BU2.png")
+image girl1 happy= crew_sprite("images/chara1BU3.png")
+image girl2 normal = crew_sprite("images/chara2BU.png")
+image girl2 all= crew_sprite("images/chara2AL.png")
+image girl3 normal= crew_sprite("images/chara3BU.png")
+image girl3 all= crew_sprite("images/chara3AL.png")
+image girl4 normal= crew_sprite("images/chara4BU.png")
+image girl4 all= crew_sprite("images/chara4AL.png")
 
 # The game starts here.
 label start:
@@ -212,6 +212,9 @@ label start:
         status = 'MONEY=%d, POWER=%d, SHIP=%d, HP=%d, 資產=%d' % (money, power, ship, hp, add_money)
     play music "hf07.mp3"
     scene bg universe
+    with sector_dissolve
+    $ discovered_worlds = set()
+    $ sector_title = "深空航道"
     $ show_button_game_menu = False #For debug only
 label first_time:
     $ p = ""
@@ -219,6 +222,7 @@ label first_time:
     centered "西元 [year] 年，在浩瀚無際的宇宙中…"
     $ shipname = Random_Name(1, True)
     e1 "歡迎來到 [shipname] 號太空船！我是庶務長。艦長，您剛從冬眠系統中醒來，小心別著涼了哦。"
+    e1 "太空衣的氣密與氧氣循環都正常。青色燈條代表生命維持系統在線，我們會陪您一起回家。"
     e1 "請問艦長，您還記得自己的名字是？"
     $ iname = renpy.input("請輸入英文名字?") or "賽門"
     show girl1 happy at right
@@ -242,15 +246,16 @@ label first_time:
             show girl4 normal
             j "我是學務長，Jamy"
             j "首先我來說明一下，本艦[shipname]的目的是返回地球。"
-            j "要返回地球需要找到回地球的蟲洞"
+            j "我們正尋找通往地球的躍遷窗口。蟲洞航行是這艘船的科幻技術，不是已經證實的現實交通方式。"
             j "不過找到回地球的天然蟲洞，機率比中樂透還低"
             j "所以需要收集POWER 60000來開啟蟲洞"
             j "另外艦上人員有Emma, Selena, Mary 和我Jamy"
             j "Selena是艦上的大副，Mary是主廚"
             j "艦長，您還有其它問題麼？"
             menu:
-                "妳們為什麼這樣穿？":
-                    j "艦上的人是西元2000的粉絲，所以這樣穿，算是復古裝囉~"
+                "太空衣有哪些功能？":
+                    j "我們穿的是同系列艙外太空衣：白色外甲保護身體，深藍關節層方便活動，頭盔內循環供氧。"
+                    j "手腕顯示氧量與輻射讀數。漂亮的星球不一定適合呼吸，所以登陸前別急著打開面罩。"
                 "我要更改艦名":
                     $ shipname = renpy.input("請輸入英文名字?") or "企業號"
                     captain "艦名改成[shipname]"
@@ -260,7 +265,7 @@ label first_time:
         "去艦長室":
             pass
 label major:
-    if power > 60000:
+    if power >= 60000:
         show girl3 normal at right
         show girl1 happy at left
         s "是否要用能量開啟通往地球的蟲洞？"
@@ -285,8 +290,11 @@ label major:
         e "航行了那麼久，終於發現可到地球的蟲洞！"      
 label find_star:    
     if n == 'earth':
-        scene bg earth 
-        e "來到地球，我們的家了"
+        scene bg earth
+        $ sector_title = "地球 / 歸航"
+        play sound "audio/warp.wav"
+        with (sector_dissolve if reduced_fx else jump_flash)
+        e "來到地球，我們的家了。藍色海洋和白色雲帶……這次星圖與光譜都確認無誤。"
         show girl1 all at left
         e " [iname]艦長，恭喜您~"
         show girl2 all
@@ -298,7 +306,9 @@ label find_star:
         j "[iname], I love you."
         scene black
         show expression (StarField().sm) as starfield   
-        "*^*(^(&*&**^($~~~嗶嗶嗶~~~"
+        play sound "audio/alert.wav"
+        with (sector_dissolve if reduced_fx else alert_flash)
+        "警報劃破艦橋的寂靜。躍遷留下的結構損傷正在擴大，救生艙啟動緊急程序。"
         s "艦長，發生緊急事件，必需使用僅能容納一人的救生船逃難"
         s "請問您要選誰逃離？"
         hide girl2 all
@@ -319,13 +329,22 @@ label find_star:
             "捨身救人，選擇自己以外的人":
                 jump special
     else:
-        e "發現[n]星"
+        if r in sector_records:
+            $ sector_title = sector_records[r][0]
+            show screen sector_scan
+            e "發現[n]星。這片區域，暫時命名為「[sector_title]」。"
+            if r not in discovered_worlds:
+                $ discovered_worlds.add(r)
+                $ survey_note = sector_records[r][1]
+                j "[survey_note]"
+        else:
+            e "發現[n]星"
         #e "[p]" 
     menu:
         "準備登陸~":
             $ pmoney = renpy.random.choice([1000, 2000, 3000, 4000, 5000, 6000, 7000, 8000, 9000, 10000])
             show girl3 normal at right
-            s "準備登陸[n]星"
+            s "準備接近[n]星。登陸艙或觀測平台已待命，先完成環境掃描再開艙。"
             hide girl3 normal
             jump onp
         "繼續在宇宙中航行":
@@ -419,8 +438,11 @@ label random_bg:
     $ distance += 1
     $ r = renpy.random.choice([1, 2,3, 4, 5, 6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42])
     $money += add_money
+    $ sector_title = sector_records.get(r, ("深空事件", ""))[0]
+
+label resolve_sector:
     
-    hide girl1 norma
+    hide girl1 normal
     hide girl1 angry
     hide girl1 sad
     hide girl1 happy
@@ -431,36 +453,50 @@ label random_bg:
     " 資產收入，MONEY = [money] (+[add_money])"
     if r == 1:
         scene bg p1
+        with sector_dissolve
     if r == 2:
         scene bg p2
+        with sector_dissolve
     if r == 3:
         scene bg p3
+        with sector_dissolve
         if first:
             captain "發現地球，我們終於可以回家了！"
             e "不是地球哦，這只是類地行星而以…"
             $ first = False
     if r == 4:
         scene bg p4
+        with sector_dissolve
     if r == 5:
         scene bg p5
+        with sector_dissolve
     if r == 6:
         scene bg p6
+        with sector_dissolve
     if r == 7:
         scene bg p7
+        with sector_dissolve
     if r == 8:
         scene bg p8
+        with sector_dissolve
     if r == 9:
         scene bg p9
+        with sector_dissolve
     if r == 10:
         scene bg p10
+        with sector_dissolve
     if r == 11:
         scene bg p11
+        with sector_dissolve
     if r == 12:
         scene bg p12
+        with sector_dissolve
     if r == 13:
         scene bg p13
+        with sector_dissolve
     if r == 14:
         scene bg casino
+        with sector_dissolve
         show girl3 normal at right
         s "恭喜您獲得參加星際賭局的資格！"
         s "您將有機會贏得10000元，獲是輸掉10000元"
@@ -482,13 +518,15 @@ label random_bg:
                 jump random_bg
     if r == 15:
         scene bg zerg
+        play sound "audio/alert.wav"
+        with (sector_dissolve if reduced_fx else alert_flash)
         show girl1 sad at right
         e "大批異形來襲！"
         hide girl1 sad
         $ i = renpy.random.choice([1,2])
         if i == 1:
             $ ship -= 10
-            " SHIP = [ship] (-50)"
+            " SHIP = [ship] (-10)"
             if ship <= 0:
                 jump end
             else:
@@ -531,6 +569,7 @@ label random_bg:
         jump random_bg
     if r == 19:
         scene bg ac1
+        with sector_dissolve
         show girl1 happy
         e "收集到殘存在宇宙中的能源"
         hide girl1 happy
@@ -541,6 +580,7 @@ label random_bg:
         jump random_bg
     if r == 20:
         scene bg ac3
+        with sector_dissolve
         show girl3 normal at right
         s "行經小行星帶"
         hide girl3 normal
@@ -559,6 +599,7 @@ label random_bg:
         jump random_bg
     if r == 21:
         scene bg ac2
+        with sector_dissolve
         if money < 5000 :
             $ ship += 5
             e "發現廢棄的機具可供使用"
@@ -612,6 +653,8 @@ label random_bg:
             jump random_bg 
         else:
             scene bg zerg2
+            play sound "audio/alert.wav"
+            with (sector_dissolve if reduced_fx else alert_flash)
             show girl1 sad at right
             e "異形蟲王來襲！"
             $ i = renpy.random.choice([1,2])
@@ -660,15 +703,19 @@ label random_bg:
             e "艦長，您知不知道，宇宙間存在著黑洞?"
             captain "有聽說，不過不是很了…"
             show girl4 normal at left
-            j "黑洞可以將任何東西都吸入，甚至是光也逃不了"
+            j "一旦越過黑洞的事件視界，連光也無法逃出；但在足夠遠的地方，仍能有穩定軌道。"
+            j "我們必須留在安全距離，別把發光的吸積盤誤認為黑洞本身。"
             hide girl1 sad
             hide girl4 normal
             $ first_r25 = False
             jump random_bg
         else:
             scene bg blackh
+            play sound "audio/alert.wav"
+            with (sector_dissolve if reduced_fx else alert_flash)
             show girl1 sad at right
-            e "緊急事件！ [shipname]遭到黑洞吸入，需要大批能源才能脫離…"
+            e "緊急事件！[shipname]偏離安全軌道，正在接近黑洞；我們還在事件視界外，立刻啟動脫離推進！"
+            s "鎖定逃逸航向！這次必須消耗大量能源，所有人繫緊安全帶。"
             hide girl1 sad
             $ i = renpy.random.choice([1,2])
             if i == 1:
@@ -684,42 +731,59 @@ label random_bg:
             jump random_bg
     if r == 26:
         scene bg ap1
+        with sector_dissolve
     if r == 27:
         scene bg ap2
+        with sector_dissolve
     if r == 28:
         scene bg ap3
+        with sector_dissolve
     if r == 29:
         scene bg ap4
+        with sector_dissolve
     if r == 30:
         scene bg ap5
+        with sector_dissolve
     if r == 31:
         scene bg ap6
+        with sector_dissolve
     if r == 32:
         scene bg ap7
+        with sector_dissolve
     if r == 33:
         scene bg ap8
+        with sector_dissolve
     if r == 34:
         scene bg ap9
+        with sector_dissolve
     if r == 35:
         scene bg ap10
+        with sector_dissolve
     if r == 36:
         scene bg ap11
+        with sector_dissolve
     if r == 37:
         scene bg ap12
+        with sector_dissolve
     if r == 38:
         scene bg ap13
+        with sector_dissolve
     if r == 39:
         scene bg ap14
+        with sector_dissolve
     if r == 40:
         scene bg ap15
+        with sector_dissolve
     if r == 41:
         scene bg ap16
+        with sector_dissolve
     if r == 42:
         scene bg ap17
-    
+        with sector_dissolve
     jump find_star
     
 label kitchen:
+    m "太空衣的補水接頭已消毒。等艙內氣壓穩定，再打開面罩吃飯；今天也要平安返航。"
     show girl2 normal at right
     # if money less than 200 go out
     if money < 200:
@@ -771,46 +835,10 @@ label kitchen:
     jump onp
     
 label special:
-    screen send_detective_screen():
-
-    # A drag group ensures that the detectives and the cities.
-        draggroup:
-
-        # Our detectives.
-                drag:
-                    drag_name "Emma"
-                    child  Transform("images/chara1AL.png", zoom=0.2)
-                    droppable False
-                    dragged detective_dragged
-                    xpos 100 ypos 100
-                drag:
-                    drag_name "Mary"
-                    child Transform("images/chara2AL.png", zoom=0.2)
-                    droppable False
-                    dragged detective_dragged
-                    xpos 200 ypos 100
-                drag:
-                    drag_name "Selena"
-                    child Transform("images/chara3AL.png", zoom=0.2)
-                    droppable False
-                    dragged detective_dragged
-                    xpos 100 ypos 300
-                drag:
-                    drag_name "Jamy"
-                    child Transform("images/chara4AL.png", zoom=0.2)
-                    droppable False
-                    dragged detective_dragged
-                    xpos 200 ypos 300
-
-        # The cities they can go to.
-                drag:
-                    drag_name "Earth"
-                    child  Transform("images/earth.jpg", zoom=0.2)
-                    draggable False
-                    xpos 450 ypos 140
+    jump send_detective
 
 label send_detective:
-    "請問您要送誰回地球？"
+    "把一位船員拖曳到右側的地球，送她登上救生艙。這個決定，會成為最後的航行紀錄。"
     call screen send_detective_screen
     captain "決定送[detective]回[earth]"
     jump end

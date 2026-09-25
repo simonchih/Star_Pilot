@@ -1,0 +1,453 @@
+[
+  {
+    "id": "bgstar",
+    "targets": [
+      "bgstar.jpg"
+    ],
+    "prompt": "Premium science-fiction manga title background: Star Fox spacecraft, cyan engines, blue ringed planet, violet nebula; darker right third for menus.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-a795770b-106a-443a-9eb4-10ad438c9930.png"
+  },
+  {
+    "id": "emma",
+    "targets": [
+      "c1.png",
+      "chara1AL.png",
+      "chara1BU0.png"
+    ],
+    "n": 1,
+    "detail": "Emma: short forest-green bob and green eyes, warm attentive expression, teal insignia accents, hand near communicator.",
+    "prompt": "Use case: identity-preserve. Edit the reference character into a polished sci-fi manga visual-novel sprite. Preserve her HUMAN FEMALE identity, recognizable face, hair color and hairstyle; depict her as an adult female crew member. Replace ALL civilian clothing with a coordinated practical futuristic pilot EVA suit: pearl-white segmented pressure armor over midnight navy flexible undersuit, charcoal gloves and magnetic boots, cyan luminous piping, tiny amber status lights, compact life-support backpack, small red triangular squadron shoulder insignia. Fully covered torso and legs, no exposed midriff or cleavage; a clear bubble space helmet with face completely visible and very subtle reflections. Exquisite ink lines and rich painted cel shading, expressive detailed eyes, premium manga game quality. ONE human woman only, FULL BODY including hair and both boots with margin, upright compact pose. Genuine transparent alpha background: no black or white rectangle, no scenery, no floor, no atmospheric halo, no vignette, no cast shadow, no lettering. 2:3 portrait composition. No animals or animal features. Emma: short forest-green bob and green eyes, warm attentive expression, teal insignia accents, hand near communicator.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-82a489d3-5a03-41ce-8fe0-95ec28d85e0a.png"
+  },
+  {
+    "id": "mary",
+    "targets": [
+      "c2.png",
+      "chara2AL.png",
+      "chara2BU.png"
+    ],
+    "n": 2,
+    "detail": "Mary: long straight indigo-blue hair, violet eyes, warm gentle smile, small orange suit accents, holding compact life-support diagnostic tablet.",
+    "prompt": "Use case: identity-preserve. Edit the reference character into a polished sci-fi manga visual-novel sprite. Preserve her HUMAN FEMALE identity, recognizable face, hair color and hairstyle; depict her as an adult female crew member. Replace ALL civilian clothing with a coordinated practical futuristic pilot EVA suit: pearl-white segmented pressure armor over midnight navy flexible undersuit, charcoal gloves and magnetic boots, cyan luminous piping, tiny amber status lights, compact life-support backpack, small red triangular squadron shoulder insignia. Fully covered torso and legs, no exposed midriff or cleavage; a clear bubble space helmet with face completely visible and very subtle reflections. Exquisite ink lines and rich painted cel shading, expressive detailed eyes, premium manga game quality. ONE human woman only, FULL BODY including hair and both boots with margin, upright compact pose. Genuine transparent alpha background: no black or white rectangle, no scenery, no floor, no atmospheric halo, no vignette, no cast shadow, no lettering. 2:3 portrait composition. No animals or animal features. Mary: long straight indigo-blue hair, violet eyes, warm gentle smile, small orange suit accents, holding compact life-support diagnostic tablet.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-d05ca1a5-39e1-4021-810f-8cadb19a3c81.png"
+  },
+  {
+    "id": "selena",
+    "targets": [
+      "c3.png",
+      "chara3AL.png",
+      "chara3BU.png"
+    ],
+    "n": 3,
+    "detail": "Selena: blonde hair in elegant bun with long face-framing bangs, violet eyes, confident upbeat first officer, small gold suit accents, one hand on hip.",
+    "prompt": "Use case: identity-preserve. Edit the reference character into a polished sci-fi manga visual-novel sprite. Preserve her HUMAN FEMALE identity, recognizable face, hair color and hairstyle; depict her as an adult female crew member. Replace ALL civilian clothing with a coordinated practical futuristic pilot EVA suit: pearl-white segmented pressure armor over midnight navy flexible undersuit, charcoal gloves and magnetic boots, cyan luminous piping, tiny amber status lights, compact life-support backpack, small red triangular squadron shoulder insignia. Fully covered torso and legs, no exposed midriff or cleavage; a clear bubble space helmet with face completely visible and very subtle reflections. Exquisite ink lines and rich painted cel shading, expressive detailed eyes, premium manga game quality. ONE human woman only, FULL BODY including hair and both boots with margin, upright compact pose. Genuine transparent alpha background: no black or white rectangle, no scenery, no floor, no atmospheric halo, no vignette, no cast shadow, no lettering. 2:3 portrait composition. No animals or animal features. Selena: blonde hair in elegant bun with long face-framing bangs, violet eyes, confident upbeat first officer, small gold suit accents, one hand on hip.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-846cda5f-5d48-455c-a21a-5da75b2d592d.png"
+  },
+  {
+    "id": "jamy",
+    "targets": [
+      "c4.png",
+      "chara4AL.png",
+      "chara4BU.png"
+    ],
+    "n": 4,
+    "detail": "Jamy: long chestnut-brown hair with fringe and pale lavender ribbon inside helmet, golden brown eyes, intelligent friendly navigator, small violet suit accents, one gloved hand holding a holographic star chart close to chest.",
+    "prompt": "Use case: identity-preserve. Edit the reference character into a polished sci-fi manga visual-novel sprite. Preserve her HUMAN FEMALE identity, recognizable face, hair color and hairstyle; depict her as an adult female crew member. Replace ALL civilian clothing with a coordinated practical futuristic pilot EVA suit: pearl-white segmented pressure armor over midnight navy flexible undersuit, charcoal gloves and magnetic boots, cyan luminous piping, tiny amber status lights, compact life-support backpack, small red triangular squadron shoulder insignia. Fully covered torso and legs, no exposed midriff or cleavage; a clear bubble space helmet with face completely visible and very subtle reflections. Exquisite ink lines and rich painted cel shading, expressive detailed eyes, premium manga game quality. ONE human woman only, FULL BODY including hair and both boots with margin, upright compact pose. Genuine transparent alpha background: no black or white rectangle, no scenery, no floor, no atmospheric halo, no vignette, no cast shadow, no lettering. 2:3 portrait composition. No animals or animal features. Jamy: long chestnut-brown hair with fringe and pale lavender ribbon inside helmet, golden brown eyes, intelligent friendly navigator, small violet suit accents, one gloved hand holding a holographic star chart close to chest.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-844736e0-65fd-4c23-a57f-a0e3118ff4ec.png"
+  },
+  {
+    "id": "u1",
+    "targets": [
+      "u1.jpg"
+    ],
+    "scene": "A panoramic view through the curved observation window of a sleek navy-white spacecraft bridge, spiral galaxy and cobalt nebula outside, restrained cyan navigation console lights framing edges, elegant sense of beginning an interstellar journey.",
+    "prompt": "Use case: illustration-story. A single exquisite finished science-fiction manga environment background for a visual novel. Landscape 4:3, ideally 1600x1200. Crisp hand-inked contours, detailed painted cel shading, cinematic depth, luminous atmospheric scattering, refined graphic shapes, midnight navy and cyan with scene-specific complementary colors. High-end space adventure comic art, not a photograph. Full-bleed continuous composition, no panels, no captions, no text, no logos, no watermark, no UI. No people, no animals. Keep the bottom quarter relatively dark and quiet for dialogue overlays. Depict: A panoramic view through the curved observation window of a sleek navy-white spacecraft bridge, spiral galaxy and cobalt nebula outside, restrained cyan navigation console lights framing edges, elegant sense of beginning an interstellar journey.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-45681e30-8109-4322-abc5-e0e5ee6fccfb.png"
+  },
+  {
+    "id": "earth",
+    "targets": [
+      "earth.jpg"
+    ],
+    "scene": "The unmistakable blue Earth from orbit, visible curved oceans and continents, wispy white clouds, gentle aurora, sunrise golden rim; tiny homeward-bound white spacecraft above Earth, hopeful cinematic homecoming.",
+    "prompt": "Use case: illustration-story. A single exquisite finished science-fiction manga environment background for a visual novel. Landscape 4:3, ideally 1600x1200. Crisp hand-inked contours, detailed painted cel shading, cinematic depth, luminous atmospheric scattering, refined graphic shapes, midnight navy and cyan with scene-specific complementary colors. High-end space adventure comic art, not a photograph. Full-bleed continuous composition, no panels, no captions, no text, no logos, no watermark, no UI. No people, no animals. Keep the bottom quarter relatively dark and quiet for dialogue overlays. Depict: The unmistakable blue Earth from orbit, visible curved oceans and continents, wispy white clouds, gentle aurora, sunrise golden rim; tiny homeward-bound white spacecraft above Earth, hopeful cinematic homecoming.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-2ea8731c-198b-447e-92e8-cc714d703596.png"
+  },
+  {
+    "id": "p2",
+    "targets": [
+      "p2.jpg"
+    ],
+    "scene": "A huge turquoise ocean exoplanet, pearly spiral cloud fronts, scattered archipelagos near the equator, a small icy moon and blue stars.",
+    "prompt": "Use case: illustration-story. A single exquisite finished science-fiction manga environment background for a visual novel. Landscape 4:3, ideally 1600x1200. Crisp hand-inked contours, detailed painted cel shading, cinematic depth, luminous atmospheric scattering, refined graphic shapes, midnight navy and cyan with scene-specific complementary colors. High-end space adventure comic art, not a photograph. Full-bleed continuous composition, no panels, no captions, no text, no logos, no watermark, no UI. No people, no animals. Keep the bottom quarter relatively dark and quiet for dialogue overlays. Depict: A huge turquoise ocean exoplanet, pearly spiral cloud fronts, scattered archipelagos near the equator, a small icy moon and blue stars.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-1b2313b9-a260-49fa-8413-710571831e4a.png"
+  },
+  {
+    "id": "p1",
+    "targets": [
+      "p1.jpg"
+    ],
+    "scene": "A dramatic rust-red desert planet with oxidized iron plains and vast canyon systems, seen above its curved limb, dusty orange sunlight and a tiny orbital probe.",
+    "prompt": "Use case: illustration-story. A single exquisite finished science-fiction manga environment background for a visual novel. Landscape 4:3, ideally 1600x1200. Crisp hand-inked contours, detailed painted cel shading, cinematic depth, luminous atmospheric scattering, refined graphic shapes, midnight navy and cyan with scene-specific complementary colors. High-end space adventure comic art, not a photograph. Full-bleed continuous composition, no panels, no captions, no text, no logos, no watermark, no UI. No people, no animals. Keep the bottom quarter relatively dark and quiet for dialogue overlays. Depict: A dramatic rust-red desert planet with oxidized iron plains and vast canyon systems, seen above its curved limb, dusty orange sunlight and a tiny orbital probe.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-3cf830aa-dd3f-49b4-b4ed-dc19c801ab7c.png"
+  },
+  {
+    "id": "p3",
+    "targets": [
+      "p3.jpg"
+    ],
+    "scene": "A beautiful Earthlike but alien terrestrial exoplanet with unfamiliar continents, teal oceans, two visible moons, amethyst cloud formations; clearly not Earth.",
+    "prompt": "Use case: illustration-story. A single exquisite finished science-fiction manga environment background for a visual novel. Landscape 4:3, ideally 1600x1200. Crisp hand-inked contours, detailed painted cel shading, cinematic depth, luminous atmospheric scattering, refined graphic shapes, midnight navy and cyan with scene-specific complementary colors. High-end space adventure comic art, not a photograph. Full-bleed continuous composition, no panels, no captions, no text, no logos, no watermark, no UI. No people, no animals. Keep the bottom quarter relatively dark and quiet for dialogue overlays. Depict: A beautiful Earthlike but alien terrestrial exoplanet with unfamiliar continents, teal oceans, two visible moons, amethyst cloud formations; clearly not Earth.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-bcbc603b-818e-451f-b997-caf0ece37d03.png"
+  },
+  {
+    "id": "p4",
+    "targets": [
+      "p4.jpg"
+    ],
+    "scene": "An enormous amber gas giant with swirling banded cloud layers and a crimson oval storm, faint auroras above its poles, small rocky moons.",
+    "prompt": "Use case: illustration-story. A single exquisite finished science-fiction manga environment background for a visual novel. Landscape 4:3, ideally 1600x1200. Crisp hand-inked contours, detailed painted cel shading, cinematic depth, luminous atmospheric scattering, refined graphic shapes, midnight navy and cyan with scene-specific complementary colors. High-end space adventure comic art, not a photograph. Full-bleed continuous composition, no panels, no captions, no text, no logos, no watermark, no UI. No people, no animals. Keep the bottom quarter relatively dark and quiet for dialogue overlays. Depict: An enormous amber gas giant with swirling banded cloud layers and a crimson oval storm, faint auroras above its poles, small rocky moons.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-de45eeea-7b74-4605-99e6-53084dba0900.png"
+  },
+  {
+    "id": "p7",
+    "targets": [
+      "p7.jpg"
+    ],
+    "scene": "A dark volcanic world cracked by incandescent orange magma rivers, towering ash clouds at the terminator, red glow against blue-violet space.",
+    "prompt": "Use case: illustration-story. A single exquisite finished science-fiction manga environment background for a visual novel. Landscape 4:3, ideally 1600x1200. Crisp hand-inked contours, detailed painted cel shading, cinematic depth, luminous atmospheric scattering, refined graphic shapes, midnight navy and cyan with scene-specific complementary colors. High-end space adventure comic art, not a photograph. Full-bleed continuous composition, no panels, no captions, no text, no logos, no watermark, no UI. No people, no animals. Keep the bottom quarter relatively dark and quiet for dialogue overlays. Depict: A dark volcanic world cracked by incandescent orange magma rivers, towering ash clouds at the terminator, red glow against blue-violet space.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-b9f80adf-e6fe-4b04-b444-ff475337bef9.png"
+  },
+  {
+    "id": "p5",
+    "targets": [
+      "p5.jpg"
+    ],
+    "scene": "A silvery white ice world with cyan fissures and frozen canyons, distant pale sun, bright ice crystals floating in foreground.",
+    "prompt": "Use case: illustration-story. A single exquisite finished science-fiction manga environment background for a visual novel. Landscape 4:3, ideally 1600x1200. Crisp hand-inked contours, detailed painted cel shading, cinematic depth, luminous atmospheric scattering, refined graphic shapes, midnight navy and cyan with scene-specific complementary colors. High-end space adventure comic art, not a photograph. Full-bleed continuous composition, no panels, no captions, no text, no logos, no watermark, no UI. No people, no animals. Keep the bottom quarter relatively dark and quiet for dialogue overlays. Depict: A silvery white ice world with cyan fissures and frozen canyons, distant pale sun, bright ice crystals floating in foreground.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-b215104f-d186-4521-ac9a-34f6405fd309.png"
+  },
+  {
+    "id": "p8",
+    "targets": [
+      "p8.jpg"
+    ],
+    "scene": "A cobalt super-Earth with towering purple atmospheric layers and a glowing auroral crown, binary suns casting golden and blue rimlight.",
+    "prompt": "Use case: illustration-story. A single exquisite finished science-fiction manga environment background for a visual novel. Landscape 4:3, ideally 1600x1200. Crisp hand-inked contours, detailed painted cel shading, cinematic depth, luminous atmospheric scattering, refined graphic shapes, midnight navy and cyan with scene-specific complementary colors. High-end space adventure comic art, not a photograph. Full-bleed continuous composition, no panels, no captions, no text, no logos, no watermark, no UI. No people, no animals. Keep the bottom quarter relatively dark and quiet for dialogue overlays. Depict: A cobalt super-Earth with towering purple atmospheric layers and a glowing auroral crown, binary suns casting golden and blue rimlight.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-51e0c1db-a0a0-48f6-b492-645896855e2d.png"
+  },
+  {
+    "id": "p6",
+    "targets": [
+      "p6.jpeg"
+    ],
+    "scene": "A luminous jade ringed gas planet with majestic thin tilted icy rings, small shadow of moon crossing its atmosphere, in ink-blue star field.",
+    "prompt": "Use case: illustration-story. A single exquisite finished science-fiction manga environment background for a visual novel. Landscape 4:3, ideally 1600x1200. Crisp hand-inked contours, detailed painted cel shading, cinematic depth, luminous atmospheric scattering, refined graphic shapes, midnight navy and cyan with scene-specific complementary colors. High-end space adventure comic art, not a photograph. Full-bleed continuous composition, no panels, no captions, no text, no logos, no watermark, no UI. No people, no animals. Keep the bottom quarter relatively dark and quiet for dialogue overlays. Depict: A luminous jade ringed gas planet with majestic thin tilted icy rings, small shadow of moon crossing its atmosphere, in ink-blue star field.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-663c3d69-68a8-4ebe-b124-3645186ce700.png"
+  },
+  {
+    "id": "p9",
+    "targets": [
+      "p9.jpg"
+    ],
+    "scene": "A cratered airless gray moon with magnificent sharp crater shadows, sparse orbital dust and a distant golden planet, lunar geology rendered with inked detail.",
+    "prompt": "Use case: illustration-story. A single exquisite finished science-fiction manga environment background for a visual novel. Landscape 4:3, ideally 1600x1200. Crisp hand-inked contours, detailed painted cel shading, cinematic depth, luminous atmospheric scattering, refined graphic shapes, midnight navy and cyan with scene-specific complementary colors. High-end space adventure comic art, not a photograph. Full-bleed continuous composition, no panels, no captions, no text, no logos, no watermark, no UI. No people, no animals. Keep the bottom quarter relatively dark and quiet for dialogue overlays. Depict: A cratered airless gray moon with magnificent sharp crater shadows, sparse orbital dust and a distant golden planet, lunar geology rendered with inked detail.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-5208932b-8ea1-45ac-90fb-88647c0f0816.png"
+  },
+  {
+    "id": "p10",
+    "targets": [
+      "p10.jpg"
+    ],
+    "scene": "A violet storm planet with vast sweeping cloud spirals and forked cyan lightning inside the clouds, bright lilac atmospheric rim.",
+    "prompt": "Use case: illustration-story. A single exquisite finished science-fiction manga environment background for a visual novel. Landscape 4:3, ideally 1600x1200. Crisp hand-inked contours, detailed painted cel shading, cinematic depth, luminous atmospheric scattering, refined graphic shapes, midnight navy and cyan with scene-specific complementary colors. High-end space adventure comic art, not a photograph. Full-bleed continuous composition, no panels, no captions, no text, no logos, no watermark, no UI. No people, no animals. Keep the bottom quarter relatively dark and quiet for dialogue overlays. Depict: A violet storm planet with vast sweeping cloud spirals and forked cyan lightning inside the clouds, bright lilac atmospheric rim.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-f676e8e8-b598-4a62-9365-d19a83c6675c.png"
+  },
+  {
+    "id": "p11",
+    "targets": [
+      "p11.jpg"
+    ],
+    "scene": "A green forest world viewed from low orbit, continent-sized emerald forests and winding cyan rivers, mountain snowcaps, an orbital survey satellite.",
+    "prompt": "Use case: illustration-story. A single exquisite finished science-fiction manga environment background for a visual novel. Landscape 4:3, ideally 1600x1200. Crisp hand-inked contours, detailed painted cel shading, cinematic depth, luminous atmospheric scattering, refined graphic shapes, midnight navy and cyan with scene-specific complementary colors. High-end space adventure comic art, not a photograph. Full-bleed continuous composition, no panels, no captions, no text, no logos, no watermark, no UI. No people, no animals. Keep the bottom quarter relatively dark and quiet for dialogue overlays. Depict: A green forest world viewed from low orbit, continent-sized emerald forests and winding cyan rivers, mountain snowcaps, an orbital survey satellite.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-5dc59ef9-5cca-4b04-8e5c-bc880cea7000.png"
+  },
+  {
+    "id": "ap1",
+    "targets": [
+      "ap1.png"
+    ],
+    "scene": "Alien surface: a turquoise lake reflecting two moons, violet crystalline mountains, small unmanned white landing craft, cyan night atmosphere.",
+    "prompt": "Use case: illustration-story. A single exquisite finished science-fiction manga environment background for a visual novel. Landscape 4:3, ideally 1600x1200. Crisp hand-inked contours, detailed painted cel shading, cinematic depth, luminous atmospheric scattering, refined graphic shapes, midnight navy and cyan with scene-specific complementary colors. High-end space adventure comic art, not a photograph. Full-bleed continuous composition, no panels, no captions, no text, no logos, no watermark, no UI. No people, no animals. Keep the bottom quarter relatively dark and quiet for dialogue overlays. Depict: Alien surface: a turquoise lake reflecting two moons, violet crystalline mountains, small unmanned white landing craft, cyan night atmosphere.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-7ce45ca5-3367-450e-863d-a15bbacdb0d5.png"
+  },
+  {
+    "id": "p12",
+    "targets": [
+      "p12.jpg"
+    ],
+    "scene": "A tidally locked exoplanet: fiery red day hemisphere on one side, icy blue night hemisphere on the other, a thin green twilight band around its middle.",
+    "prompt": "Use case: illustration-story. A single exquisite finished science-fiction manga environment background for a visual novel. Landscape 4:3, ideally 1600x1200. Crisp hand-inked contours, detailed painted cel shading, cinematic depth, luminous atmospheric scattering, refined graphic shapes, midnight navy and cyan with scene-specific complementary colors. High-end space adventure comic art, not a photograph. Full-bleed continuous composition, no panels, no captions, no text, no logos, no watermark, no UI. No people, no animals. Keep the bottom quarter relatively dark and quiet for dialogue overlays. Depict: A tidally locked exoplanet: fiery red day hemisphere on one side, icy blue night hemisphere on the other, a thin green twilight band around its middle.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-14c26c97-328b-4b69-8684-41861f4519ab.png"
+  },
+  {
+    "id": "ap2",
+    "targets": [
+      "ap2.png"
+    ],
+    "scene": "Alien surface: orange desert dunes with eroded stone arches, dramatic long shadows from two suns, distant tiny research outpost.",
+    "prompt": "Use case: illustration-story. A single exquisite finished science-fiction manga environment background for a visual novel. Landscape 4:3, ideally 1600x1200. Crisp hand-inked contours, detailed painted cel shading, cinematic depth, luminous atmospheric scattering, refined graphic shapes, midnight navy and cyan with scene-specific complementary colors. High-end space adventure comic art, not a photograph. Full-bleed continuous composition, no panels, no captions, no text, no logos, no watermark, no UI. No people, no animals. Keep the bottom quarter relatively dark and quiet for dialogue overlays. Depict: Alien surface: orange desert dunes with eroded stone arches, dramatic long shadows from two suns, distant tiny research outpost.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-34edccab-737f-4b96-912c-7b4ea0a748ef.png"
+  },
+  {
+    "id": "ap3",
+    "targets": [
+      "ap3.png"
+    ],
+    "scene": "Alien surface: jagged blue ice canyon, aurora curtains flowing over a starry polar sky, a small white exploration rover on the ledge.",
+    "prompt": "Use case: illustration-story. A single exquisite finished science-fiction manga environment background for a visual novel. Landscape 4:3, ideally 1600x1200. Crisp hand-inked contours, detailed painted cel shading, cinematic depth, luminous atmospheric scattering, refined graphic shapes, midnight navy and cyan with scene-specific complementary colors. High-end space adventure comic art, not a photograph. Full-bleed continuous composition, no panels, no captions, no text, no logos, no watermark, no UI. No people, no animals. Keep the bottom quarter relatively dark and quiet for dialogue overlays. Depict: Alien surface: jagged blue ice canyon, aurora curtains flowing over a starry polar sky, a small white exploration rover on the ledge.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-4b01358e-4d32-4e10-bccb-b58795000997.png"
+  },
+  {
+    "id": "p13",
+    "targets": [
+      "p13.jpg"
+    ],
+    "scene": "A golden desert super-Earth encircled by several thin arcs of dust, a large neighboring lavender moon, sunlight glinting off an orbital observation station.",
+    "prompt": "Use case: illustration-story. A single exquisite finished science-fiction manga environment background for a visual novel. Landscape 4:3, ideally 1600x1200. Crisp hand-inked contours, detailed painted cel shading, cinematic depth, luminous atmospheric scattering, refined graphic shapes, midnight navy and cyan with scene-specific complementary colors. High-end space adventure comic art, not a photograph. Full-bleed continuous composition, no panels, no captions, no text, no logos, no watermark, no UI. No people, no animals. Keep the bottom quarter relatively dark and quiet for dialogue overlays. Depict: A golden desert super-Earth encircled by several thin arcs of dust, a large neighboring lavender moon, sunlight glinting off an orbital observation station.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-5b71c52c-fcfb-46fb-bca7-9e30ec489c43.png"
+  },
+  {
+    "id": "ap4",
+    "targets": [
+      "ap4.png"
+    ],
+    "scene": "Alien surface: emerald bioluminescent fungal forest with vast umbrella-shaped canopies, sparkling spores, navy water and glowing cyan roots; no creatures.",
+    "prompt": "Use case: illustration-story. A single exquisite finished science-fiction manga environment background for a visual novel. Landscape 4:3, ideally 1600x1200. Crisp hand-inked contours, detailed painted cel shading, cinematic depth, luminous atmospheric scattering, refined graphic shapes, midnight navy and cyan with scene-specific complementary colors. High-end space adventure comic art, not a photograph. Full-bleed continuous composition, no panels, no captions, no text, no logos, no watermark, no UI. No people, no animals. Keep the bottom quarter relatively dark and quiet for dialogue overlays. Depict: Alien surface: emerald bioluminescent fungal forest with vast umbrella-shaped canopies, sparkling spores, navy water and glowing cyan roots; no creatures.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-b06b1fcb-ada1-4743-85b5-0324ebe5a031.png"
+  },
+  {
+    "id": "ap5",
+    "targets": [
+      "ap5.png"
+    ],
+    "scene": "Alien surface: obsidian volcanic plateau with branching lava rivers, glowing orange caldera in distance, orbiting moon above smoky violet sky.",
+    "prompt": "Use case: illustration-story. A single exquisite finished science-fiction manga environment background for a visual novel. Landscape 4:3, ideally 1600x1200. Crisp hand-inked contours, detailed painted cel shading, cinematic depth, luminous atmospheric scattering, refined graphic shapes, midnight navy and cyan with scene-specific complementary colors. High-end space adventure comic art, not a photograph. Full-bleed continuous composition, no panels, no captions, no text, no logos, no watermark, no UI. No people, no animals. Keep the bottom quarter relatively dark and quiet for dialogue overlays. Depict: Alien surface: obsidian volcanic plateau with branching lava rivers, glowing orange caldera in distance, orbiting moon above smoky violet sky.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-48d6a118-968e-44fd-9e19-2e4a3beb355c.png"
+  },
+  {
+    "id": "ap6",
+    "targets": [
+      "ap6.png"
+    ],
+    "scene": "Alien surface: oceanic floating science platforms connected by bridges, immense turquoise sea, majestic ringed planet hanging low in a lavender sky.",
+    "prompt": "Use case: illustration-story. A single exquisite finished science-fiction manga environment background for a visual novel. Landscape 4:3, ideally 1600x1200. Crisp hand-inked contours, detailed painted cel shading, cinematic depth, luminous atmospheric scattering, refined graphic shapes, midnight navy and cyan with scene-specific complementary colors. High-end space adventure comic art, not a photograph. Full-bleed continuous composition, no panels, no captions, no text, no logos, no watermark, no UI. No people, no animals. Keep the bottom quarter relatively dark and quiet for dialogue overlays. Depict: Alien surface: oceanic floating science platforms connected by bridges, immense turquoise sea, majestic ringed planet hanging low in a lavender sky.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-962b6229-bd07-4ced-82e7-07fd33365df4.png"
+  },
+  {
+    "id": "ap7",
+    "targets": [
+      "ap7.png"
+    ],
+    "scene": "Alien surface: pale crystalline desert filled with faceted rose-quartz spires, soft golden sunrise, dramatic graphic silhouettes.",
+    "prompt": "Use case: illustration-story. A single exquisite finished science-fiction manga environment background for a visual novel. Landscape 4:3, ideally 1600x1200. Crisp hand-inked contours, detailed painted cel shading, cinematic depth, luminous atmospheric scattering, refined graphic shapes, midnight navy and cyan with scene-specific complementary colors. High-end space adventure comic art, not a photograph. Full-bleed continuous composition, no panels, no captions, no text, no logos, no watermark, no UI. No people, no animals. Keep the bottom quarter relatively dark and quiet for dialogue overlays. Depict: Alien surface: pale crystalline desert filled with faceted rose-quartz spires, soft golden sunrise, dramatic graphic silhouettes.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-2635291f-0cf1-4627-8ecd-e9793eb39986.png"
+  },
+  {
+    "id": "ap8",
+    "targets": [
+      "ap8.png"
+    ],
+    "scene": "Alien surface: ancient uninhabited alien observatory of angular dark stone, glowing cyan concentric astronomical rings, star-filled purple night.",
+    "prompt": "Use case: illustration-story. A single exquisite finished science-fiction manga environment background for a visual novel. Landscape 4:3, ideally 1600x1200. Crisp hand-inked contours, detailed painted cel shading, cinematic depth, luminous atmospheric scattering, refined graphic shapes, midnight navy and cyan with scene-specific complementary colors. High-end space adventure comic art, not a photograph. Full-bleed continuous composition, no panels, no captions, no text, no logos, no watermark, no UI. No people, no animals. Keep the bottom quarter relatively dark and quiet for dialogue overlays. Depict: Alien surface: ancient uninhabited alien observatory of angular dark stone, glowing cyan concentric astronomical rings, star-filled purple night.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-b5380026-8928-4d79-850a-18f526e35893.png"
+  },
+  {
+    "id": "ap10",
+    "targets": [
+      "ap10.png"
+    ],
+    "scene": "Alien surface: a white geodesic research base on a dusty red plain, photovoltaic arrays and radio dishes, a tiny blue sun on the horizon.",
+    "prompt": "Use case: illustration-story. A single exquisite finished science-fiction manga environment background for a visual novel. Landscape 4:3, ideally 1600x1200. Crisp hand-inked contours, detailed painted cel shading, cinematic depth, luminous atmospheric scattering, refined graphic shapes, midnight navy and cyan with scene-specific complementary colors. High-end space adventure comic art, not a photograph. Full-bleed continuous composition, no panels, no captions, no text, no logos, no watermark, no UI. No people, no animals. Keep the bottom quarter relatively dark and quiet for dialogue overlays. Depict: Alien surface: a white geodesic research base on a dusty red plain, photovoltaic arrays and radio dishes, a tiny blue sun on the horizon.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-ce95c49b-581f-440a-938d-255e0dd7ac10.png"
+  },
+  {
+    "id": "ap9",
+    "targets": [
+      "ap9.png"
+    ],
+    "scene": "Alien surface: terraced green canyon with cascading waterfalls, white exploration drone, great blue moon and wispy high clouds.",
+    "prompt": "Use case: illustration-story. A single exquisite finished science-fiction manga environment background for a visual novel. Landscape 4:3, ideally 1600x1200. Crisp hand-inked contours, detailed painted cel shading, cinematic depth, luminous atmospheric scattering, refined graphic shapes, midnight navy and cyan with scene-specific complementary colors. High-end space adventure comic art, not a photograph. Full-bleed continuous composition, no panels, no captions, no text, no logos, no watermark, no UI. No people, no animals. Keep the bottom quarter relatively dark and quiet for dialogue overlays. Depict: Alien surface: terraced green canyon with cascading waterfalls, white exploration drone, great blue moon and wispy high clouds.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-c8ee8ff3-025a-4887-956b-654a7d6a25f6.png"
+  },
+  {
+    "id": "ap11",
+    "targets": [
+      "ap11.png"
+    ],
+    "scene": "Alien surface: tall basalt hexagonal columns and a black reflective lake, flowing emerald aurora and stars above.",
+    "prompt": "Use case: illustration-story. A single exquisite finished science-fiction manga environment background for a visual novel. Landscape 4:3, ideally 1600x1200. Crisp hand-inked contours, detailed painted cel shading, cinematic depth, luminous atmospheric scattering, refined graphic shapes, midnight navy and cyan with scene-specific complementary colors. High-end space adventure comic art, not a photograph. Full-bleed continuous composition, no panels, no captions, no text, no logos, no watermark, no UI. No people, no animals. Keep the bottom quarter relatively dark and quiet for dialogue overlays. Depict: Alien surface: tall basalt hexagonal columns and a black reflective lake, flowing emerald aurora and stars above.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-6034fe85-b3aa-47ca-84be-f1b614dade2e.png"
+  },
+  {
+    "id": "ap14",
+    "targets": [
+      "ap14.png"
+    ],
+    "scene": "Alien surface: lush dark jungle valley lit by hundreds of tiny cyan plants, winding glassy river, towering distant mountains, no creatures.",
+    "prompt": "Use case: illustration-story. A single exquisite finished science-fiction manga environment background for a visual novel. Landscape 4:3, ideally 1600x1200. Crisp hand-inked contours, detailed painted cel shading, cinematic depth, luminous atmospheric scattering, refined graphic shapes, midnight navy and cyan with scene-specific complementary colors. High-end space adventure comic art, not a photograph. Full-bleed continuous composition, no panels, no captions, no text, no logos, no watermark, no UI. No people, no animals. Keep the bottom quarter relatively dark and quiet for dialogue overlays. Depict: Alien surface: lush dark jungle valley lit by hundreds of tiny cyan plants, winding glassy river, towering distant mountains, no creatures.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-def8940d-c1b5-4702-ad19-1750313e1200.png"
+  },
+  {
+    "id": "ap12",
+    "targets": [
+      "ap12.png"
+    ],
+    "scene": "Alien surface: cloud-top floating city of silver arches and cyan energy sails over a vast pale golden gas-giant atmosphere, no people.",
+    "prompt": "Use case: illustration-story. A single exquisite finished science-fiction manga environment background for a visual novel. Landscape 4:3, ideally 1600x1200. Crisp hand-inked contours, detailed painted cel shading, cinematic depth, luminous atmospheric scattering, refined graphic shapes, midnight navy and cyan with scene-specific complementary colors. High-end space adventure comic art, not a photograph. Full-bleed continuous composition, no panels, no captions, no text, no logos, no watermark, no UI. No people, no animals. Keep the bottom quarter relatively dark and quiet for dialogue overlays. Depict: Alien surface: cloud-top floating city of silver arches and cyan energy sails over a vast pale golden gas-giant atmosphere, no people.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-e29de1fd-610d-4342-94ff-7a488efe8737.png"
+  },
+  {
+    "id": "ap15",
+    "targets": [
+      "ap15.png"
+    ],
+    "scene": "Alien surface: glittering diamond-like mineral cliffs beside a pink salt sea, broad rings crossing a twilight purple sky.",
+    "prompt": "Use case: illustration-story. A single exquisite finished science-fiction manga environment background for a visual novel. Landscape 4:3, ideally 1600x1200. Crisp hand-inked contours, detailed painted cel shading, cinematic depth, luminous atmospheric scattering, refined graphic shapes, midnight navy and cyan with scene-specific complementary colors. High-end space adventure comic art, not a photograph. Full-bleed continuous composition, no panels, no captions, no text, no logos, no watermark, no UI. No people, no animals. Keep the bottom quarter relatively dark and quiet for dialogue overlays. Depict: Alien surface: glittering diamond-like mineral cliffs beside a pink salt sea, broad rings crossing a twilight purple sky.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-2f661dc1-90a6-4e5a-8dc2-8c3f5d1fa919.png"
+  },
+  {
+    "id": "ap13",
+    "targets": [
+      "ap13.png"
+    ],
+    "scene": "Alien surface: a quiet crater valley on an airless moon, sharp ridges, white robotic excavator, enormous blue planet suspended in black sky.",
+    "prompt": "Use case: illustration-story. A single exquisite finished science-fiction manga environment background for a visual novel. Landscape 4:3, ideally 1600x1200. Crisp hand-inked contours, detailed painted cel shading, cinematic depth, luminous atmospheric scattering, refined graphic shapes, midnight navy and cyan with scene-specific complementary colors. High-end space adventure comic art, not a photograph. Full-bleed continuous composition, no panels, no captions, no text, no logos, no watermark, no UI. No people, no animals. Keep the bottom quarter relatively dark and quiet for dialogue overlays. Depict: Alien surface: a quiet crater valley on an airless moon, sharp ridges, white robotic excavator, enormous blue planet suspended in black sky.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-be3afdfc-d111-42aa-8cef-18450f4e4811.png"
+  },
+  {
+    "id": "ap16",
+    "targets": [
+      "ap16.png"
+    ],
+    "scene": "Alien surface: windswept frost plain with orange thermal vents, blue ice towers, distant white weather station under a green sky.",
+    "prompt": "Use case: illustration-story. A single exquisite finished science-fiction manga environment background for a visual novel. Landscape 4:3, ideally 1600x1200. Crisp hand-inked contours, detailed painted cel shading, cinematic depth, luminous atmospheric scattering, refined graphic shapes, midnight navy and cyan with scene-specific complementary colors. High-end space adventure comic art, not a photograph. Full-bleed continuous composition, no panels, no captions, no text, no logos, no watermark, no UI. No people, no animals. Keep the bottom quarter relatively dark and quiet for dialogue overlays. Depict: Alien surface: windswept frost plain with orange thermal vents, blue ice towers, distant white weather station under a green sky.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-1ec7d02b-c58d-47b2-ae5b-2b1e2d6668e9.png"
+  },
+  {
+    "id": "ap17",
+    "targets": [
+      "ap17.png"
+    ],
+    "scene": "Alien surface: a surreal twilight shore where a giant broken moon fills the sky and an orbital ring gleams overhead, silver sand and cyan tide.",
+    "prompt": "Use case: illustration-story. A single exquisite finished science-fiction manga environment background for a visual novel. Landscape 4:3, ideally 1600x1200. Crisp hand-inked contours, detailed painted cel shading, cinematic depth, luminous atmospheric scattering, refined graphic shapes, midnight navy and cyan with scene-specific complementary colors. High-end space adventure comic art, not a photograph. Full-bleed continuous composition, no panels, no captions, no text, no logos, no watermark, no UI. No people, no animals. Keep the bottom quarter relatively dark and quiet for dialogue overlays. Depict: Alien surface: a surreal twilight shore where a giant broken moon fills the sky and an orbital ring gleams overhead, silver sand and cyan tide.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-990f7cee-25c8-4251-8018-4c1ff3bc3caf.png"
+  },
+  {
+    "id": "ac2",
+    "targets": [
+      "ac2.png"
+    ],
+    "scene": "A grand orbital shipyard of white gantries and amber service lights, partly assembled elegant spacecraft hull, cyan welding light, spare modules floating neatly in docking bays.",
+    "prompt": "Use case: illustration-story. A single exquisite finished science-fiction manga environment background for a visual novel. Landscape 4:3, ideally 1600x1200. Crisp hand-inked contours, detailed painted cel shading, cinematic depth, luminous atmospheric scattering, refined graphic shapes, midnight navy and cyan with scene-specific complementary colors. High-end space adventure comic art, not a photograph. Full-bleed continuous composition, no panels, no captions, no text, no logos, no watermark, no UI. No people, no animals. Keep the bottom quarter relatively dark and quiet for dialogue overlays. Depict: A grand orbital shipyard of white gantries and amber service lights, partly assembled elegant spacecraft hull, cyan welding light, spare modules floating neatly in docking bays.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-c72bb52e-cfd3-4269-b766-b92b2a7e197c.png"
+  },
+  {
+    "id": "ac1",
+    "targets": [
+      "ac1.png"
+    ],
+    "scene": "A derelict compact fusion-energy station drifting above a blue planet, intact cyan power cells glowing in dark metal framework, salvage drone approaching, hopeful discovery.",
+    "prompt": "Use case: illustration-story. A single exquisite finished science-fiction manga environment background for a visual novel. Landscape 4:3, ideally 1600x1200. Crisp hand-inked contours, detailed painted cel shading, cinematic depth, luminous atmospheric scattering, refined graphic shapes, midnight navy and cyan with scene-specific complementary colors. High-end space adventure comic art, not a photograph. Full-bleed continuous composition, no panels, no captions, no text, no logos, no watermark, no UI. No people, no animals. Keep the bottom quarter relatively dark and quiet for dialogue overlays. Depict: A derelict compact fusion-energy station drifting above a blue planet, intact cyan power cells glowing in dark metal framework, salvage drone approaching, hopeful discovery.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-1dbc4098-8d7e-4acd-ab5f-4ab3c6be19aa.png"
+  },
+  {
+    "id": "ac3",
+    "targets": [
+      "ac3.png"
+    ],
+    "scene": "A dense asteroid belt with angular charcoal boulders and icy fragments, small sleek navy-white ship weaving through gaps, dramatic perspective and amber warning glints.",
+    "prompt": "Use case: illustration-story. A single exquisite finished science-fiction manga environment background for a visual novel. Landscape 4:3, ideally 1600x1200. Crisp hand-inked contours, detailed painted cel shading, cinematic depth, luminous atmospheric scattering, refined graphic shapes, midnight navy and cyan with scene-specific complementary colors. High-end space adventure comic art, not a photograph. Full-bleed continuous composition, no panels, no captions, no text, no logos, no watermark, no UI. No people, no animals. Keep the bottom quarter relatively dark and quiet for dialogue overlays. Depict: A dense asteroid belt with angular charcoal boulders and icy fragments, small sleek navy-white ship weaving through gaps, dramatic perspective and amber warning glints.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-89fed4f1-79db-4ee6-b4f1-ab539993df87.png"
+  },
+  {
+    "id": "blackh",
+    "targets": [
+      "blackh.png"
+    ],
+    "scene": "A scientifically inspired black hole: dark circular shadow, brilliant tilted golden accretion disk whose lensed light bends above and below the shadow, distorted background stars, small escaping cyan-lit spacecraft far outside event horizon.",
+    "prompt": "Use case: illustration-story. A single exquisite finished science-fiction manga environment background for a visual novel. Landscape 4:3, ideally 1600x1200. Crisp hand-inked contours, detailed painted cel shading, cinematic depth, luminous atmospheric scattering, refined graphic shapes, midnight navy and cyan with scene-specific complementary colors. High-end space adventure comic art, not a photograph. Full-bleed continuous composition, no panels, no captions, no text, no logos, no watermark, no UI. No people, no animals. Keep the bottom quarter relatively dark and quiet for dialogue overlays. Depict: A scientifically inspired black hole: dark circular shadow, brilliant tilted golden accretion disk whose lensed light bends above and below the shadow, distorted background stars, small escaping cyan-lit spacecraft far outside event horizon.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-dc91d3b8-9d9c-4e2e-8a72-d1cbe663cd22.png"
+  },
+  {
+    "id": "zerg",
+    "targets": [
+      "zerg.jpg"
+    ],
+    "scene": "A hostile swarm of biomechanical alien interceptors emerging from a crimson nebula, chitin-like purple armor, cyan-white defending human ship in foreground, kinetic comic battle energy trails; no gore.",
+    "prompt": "Use case: illustration-story. A single exquisite finished science-fiction manga environment background for a visual novel. Landscape 4:3, ideally 1600x1200. Crisp hand-inked contours, detailed painted cel shading, cinematic depth, luminous atmospheric scattering, refined graphic shapes, midnight navy and cyan with scene-specific complementary colors. High-end space adventure comic art, not a photograph. Full-bleed continuous composition, no panels, no captions, no text, no logos, no watermark, no UI. No people, no animals. Keep the bottom quarter relatively dark and quiet for dialogue overlays. Depict: A hostile swarm of biomechanical alien interceptors emerging from a crimson nebula, chitin-like purple armor, cyan-white defending human ship in foreground, kinetic comic battle energy trails; no gore.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-1568c50d-669d-4bd9-92b6-94ec0c6ae2c7.png"
+  },
+  {
+    "id": "casino",
+    "targets": [
+      "casino.png"
+    ],
+    "scene": "Interior of an elegant orbital recreation lounge: holographic roulette-style circular table, luminous cyan geometric screens with no readable text, navy and magenta architecture, panoramic window toward a ringed planet, no people.",
+    "prompt": "Use case: illustration-story. A single exquisite finished science-fiction manga environment background for a visual novel. Landscape 4:3, ideally 1600x1200. Crisp hand-inked contours, detailed painted cel shading, cinematic depth, luminous atmospheric scattering, refined graphic shapes, midnight navy and cyan with scene-specific complementary colors. High-end space adventure comic art, not a photograph. Full-bleed continuous composition, no panels, no captions, no text, no logos, no watermark, no UI. No people, no animals. Keep the bottom quarter relatively dark and quiet for dialogue overlays. Depict: Interior of an elegant orbital recreation lounge: holographic roulette-style circular table, luminous cyan geometric screens with no readable text, navy and magenta architecture, panoramic window toward a ringed planet, no people.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-e0baf602-1dc1-42c0-a428-81a269e8f1be.png"
+  },
+  {
+    "id": "zerg2",
+    "targets": [
+      "zerg2.png"
+    ],
+    "scene": "An enormous menacing alien hive-mothership, dark violet organic armor with luminous magenta core and sweeping claw-like fins, tiny human spacecraft maneuvering in foreground, spectacular scale; no gore.",
+    "prompt": "Use case: illustration-story. A single exquisite finished science-fiction manga environment background for a visual novel. Landscape 4:3, ideally 1600x1200. Crisp hand-inked contours, detailed painted cel shading, cinematic depth, luminous atmospheric scattering, refined graphic shapes, midnight navy and cyan with scene-specific complementary colors. High-end space adventure comic art, not a photograph. Full-bleed continuous composition, no panels, no captions, no text, no logos, no watermark, no UI. No people, no animals. Keep the bottom quarter relatively dark and quiet for dialogue overlays. Depict: An enormous menacing alien hive-mothership, dark violet organic armor with luminous magenta core and sweeping claw-like fins, tiny human spacecraft maneuvering in foreground, spectacular scale; no gore.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-efb18e99-1ecf-4595-af10-3632d633850c.png"
+  },
+  {
+    "id": "paris",
+    "targets": [
+      "paris.jpg"
+    ],
+    "scene": "A tiny futuristic human colony at night beneath a glass environmental dome, graceful tower reminiscent of Paris, cyan transit lines and warm amber windows, purple stars overhead.",
+    "prompt": "Use case: illustration-story. A single exquisite finished science-fiction manga environment background for a visual novel. Landscape 4:3, ideally 1600x1200. Crisp hand-inked contours, detailed painted cel shading, cinematic depth, luminous atmospheric scattering, refined graphic shapes, midnight navy and cyan with scene-specific complementary colors. High-end space adventure comic art, not a photograph. Full-bleed continuous composition, no panels, no captions, no text, no logos, no watermark, no UI. No people, no animals. Keep the bottom quarter relatively dark and quiet for dialogue overlays. Depict: A tiny futuristic human colony at night beneath a glass environmental dome, graceful tower reminiscent of Paris, cyan transit lines and warm amber windows, purple stars overhead.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-7f44b0f9-e689-40c3-b77d-e7bb0dd11908.png"
+  },
+  {
+    "id": "emma_angry",
+    "targets": [
+      "chara1BU1.png"
+    ],
+    "mood": "determined alarmed expression, eyebrows lowered, eyes focused, mouth speaking firmly; a single gloved fist near chest",
+    "prompt": "Use case: identity-preserve. Edit this exact HUMAN FEMALE adult character Emma, preserve her short green bob hairstyle, green eyes, white/navy/cyan EVA spacesuit, clear bubble helmet, body proportions, full-body framing and art style exactly. Change only her facial expression and small hand gesture to: determined alarmed expression, eyebrows lowered, eyes focused, mouth speaking firmly; a single gloved fist near chest. Production sprite, full body and both boots visible, genuine transparent alpha background, no backdrop or shadow or lettering. Do not change clothing, hair, identity, camera scale or palette.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-f131ccc1-432c-46a5-bae9-4431ba907305.png"
+  },
+  {
+    "id": "emma_sad",
+    "targets": [
+      "chara1BU2.png"
+    ],
+    "mood": "worried and concerned expression, eyebrows raised inward, small parted lips, hand touching communicator; no tears",
+    "prompt": "Use case: identity-preserve. Edit this exact HUMAN FEMALE adult character Emma, preserve her short green bob hairstyle, green eyes, white/navy/cyan EVA spacesuit, clear bubble helmet, body proportions, full-body framing and art style exactly. Change only her facial expression and small hand gesture to: worried and concerned expression, eyebrows raised inward, small parted lips, hand touching communicator; no tears. Production sprite, full body and both boots visible, genuine transparent alpha background, no backdrop or shadow or lettering. Do not change clothing, hair, identity, camera scale or palette.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-0a97e122-b67b-4727-bc42-77a1f4a702a3.png"
+  },
+  {
+    "id": "emma_happy",
+    "targets": [
+      "chara1BU3.png"
+    ],
+    "mood": "joyful relieved smile, bright green eyes, a small confident thumbs up gesture with gloved hand near chest",
+    "prompt": "Use case: identity-preserve. Edit this exact HUMAN FEMALE adult character Emma, preserve her short green bob hairstyle, green eyes, white/navy/cyan EVA spacesuit, clear bubble helmet, body proportions, full-body framing and art style exactly. Change only her facial expression and small hand gesture to: joyful relieved smile, bright green eyes, a small confident thumbs up gesture with gloved hand near chest. Production sprite, full body and both boots visible, genuine transparent alpha background, no backdrop or shadow or lettering. Do not change clothing, hair, identity, camera scale or palette.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-b1865fd1-3f15-4861-bd4f-2e5166ee165a.png"
+  },
+  {
+    "id": "star",
+    "targets": [
+      "star.png"
+    ],
+    "prompt": "Use case: stylized-concept. Create ONE exquisite tiny sci-fi comic particle sprite: a brilliant cyan-white four-point star glint, fine long horizontal and vertical rays, compact soft turquoise core glow. Centered in square canvas. Genuine transparent alpha background, no dark backdrop, no border, no lettering, no other objects. Intended to be scaled down for a game hyperspace starfield. Clean luminous elegant shape.",
+    "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-6ed425af-9c36-4873-896d-940510722262.png"
+  }
+]

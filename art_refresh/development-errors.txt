@@ -1,0 +1,10 @@
+﻿I'm sorry, but errors were detected in your script. Please correct the
+errors listed below, and try again.
+
+
+File "game/art_tests.rpy", line 45: expected 'label_name' not found.
+    advance until screen "choice" or label "random_bg"
+                                          ^
+
+Ren'Py Version: Ren'Py 8.5.3.26051504
+Fri Sep 25 19:55:09 2026

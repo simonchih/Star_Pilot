@@ -1,0 +1,11 @@
+{
+  "prompt": "Create a finished square 1024x1024 application icon for the science-fiction manga game Star Pilot 2. A bold silver-white futuristic spacecraft pointing diagonally upward toward the upper right, with two luminous cyan engine trails, in front of a deep midnight-blue planet with a thin turquoise orbital ring. Elegant cel-shaded comic illustration with crisp contours and carefully polished metallic highlights. The ship should occupy most of the icon and have a strong easily recognizable silhouette at 32 pixels. Simple dark navy background, restrained violet depth, a single small amber star. Add a prominent clean white numeral '2' in the lower right quadrant with a dark blue outline; no other text, no logos, no animal characters. Square full-bleed app icon, no external frame, no mockup, no surrounding padding.",
+  "source": "C:\\Users\\User\\.codex\\generated_images\\01a0d841-cda9-7910-bb56-5c17a8eccfe2\\exec-604ad3cb-f8ea-4e52-b071-dc540c45770a.png",
+  "tool": "built-in image_gen",
+  "master": "art_refresh/masters/app-icon.png",
+  "outputs": [
+    "icon.ico",
+    "icon.icns",
+    "game/gui/window_icon.png"
+  ]
+}

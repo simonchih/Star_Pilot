@@ -8,49 +8,20 @@
 # http://www.renpy.org/doc/html/screen_special.html#say
 
 screen say(who, what, side_image=None, two_window=False):
-
-    # Defaults for side_image and two_window
-
-    # Decide if we want to use the one-window or two-window varaint.
-    if not two_window:
-        vbox xalign 0.5:
-            $  status = '$=%d, POWER=%d, SHIP=%d, HP=%d, 資產=%d, 航行: %d光年' % (money, power, ship, hp, add_money,distance)
-            if Display_Status:
-                text status id "status"
-        # The one window variant.    
-        window :
-            id "window"
-            vbox:
-                if who:
-                    text who id "who"
-                text what id "what"
-
-    else:
-
-        # The two window variant.
+    use flight_hud
+    window:
+        id "window"
         vbox:
-            style "say_two_window_vbox"
-
-            if who:            
-                window:
-                    style "say_who_window"
-
-                    text who:
-                        id "who"
-                        
-            window:
-                id "window"
-
-                has vbox:
-                    style "say_vbox"
-
-                text what id "what"
-              
-    # If there's a side image, display it above the text.
+            spacing 7
+            if who:
+                text who id "who"
+            text what id "what"
+    if side_image or Display_Status:
+        add Solid("#4ad4e6", xsize=800, ysize=2) ypos 442
     if side_image:
-        add side_image
-    else:
-        add SideImage() xalign 0.0 yalign 1.0
+        add side_image xpos 22 yalign 1.0
+    if side_image or Display_Status:
+        use quick_flight_controls
 
 
 ##############################################################################
@@ -60,31 +31,25 @@ screen say(who, what, side_image=None, two_window=False):
 # http://www.renpy.org/doc/html/screen_special.html#choice
 
 screen choice(items):
-
-    window:
-        style "menu_window"        
-        #xalign 0.5
-        #yalign 0.5
-        vbox xalign 0.5:
-            $  status = '$=%d, POWER=%d, SHIP=%d, HP=%d, 資產=%d, 航行: %d光年' % (money, power, ship, hp, add_money,distance)
-            if Display_Status:
-                text status id "status"
-        vbox xalign 0.5 yalign 0.5:
-            style "menu"
-            spacing 2
-            
+    use flight_hud
+    frame:
+        background Solid("#061525ed")
+        xalign .5
+        yalign .55
+        xsize 630
+        padding (18, 16)
+        vbox:
+            spacing 8
+            text "艦長，請下達指令" size 18 color "#76dfed"
             for item in items:
-                
-                if item.action:  
-                    
-                    button:
+                if item.action:
+                    textbutton item.caption:
                         action item.action
-                        style "menu_choice_button"                        
-
-                        text item.caption style "menu_choice"
-                    
+                        xfill True
+                        text_size 20
                 else:
-                    text item.caption style "menu_caption"
+                    text item.caption size 19
+
 
 init -2 python:
     config.narrator_menu = True
@@ -168,30 +133,27 @@ screen nvl(dialogue, items=None):
 # http://www.renpy.org/doc/html/screen_special.html#main-menu
 
 screen main_menu():
-
-    # This ensures that any other menu screen is replaced.
     tag menu
-
-    # The background of the main menu.
-    window:
-        style "mm_root"
-
-        vbox:
-            text "Normal Version" color "0b0bf9"
-    # The main menu buttons.
+    add Transform("images/bgstar.jpg", xysize=(800, 600))
     frame:
-        style_group "mm"
-        xalign .98
-        yalign .98
+        background Solid("#061321c9")
+        xpos 458
+        ypos 60
+        xsize 316
+        padding (22, 22)
+        vbox:
+            spacing 9
+            text "DEEP SPACE CHRONICLES" size 12 color "#79d8ed"
+            text "STAR\nPILOT 2" size 51 bold True color "#f3faff"
+            text "星際迷航員 · 歸航計畫" size 19 color "#a8daee"
+            null height 15
+            textbutton "開始遊戲" action Start() xfill True
+            textbutton "載入遊戲" action ShowMenu("load") xfill True
+            textbutton "偏好設定" action ShowMenu("preferences") xfill True
+            textbutton "製作與素材" action ShowMenu("source") xfill True
+            textbutton "離開" action Quit(confirm=True) xfill True
+    text "探索未知星域，帶領妳們平安返航。" xpos 26 ypos 557 size 17 color "#c5e8f4"
 
-        has vbox
-
-        textbutton _("開  始  遊  戲") action Start()
-        textbutton _("載  入  遊  戲") action ShowMenu("load")
-        textbutton _("偏  好  設  定") action ShowMenu("preferences")
-        textbutton _("主要素材來源") action ShowMenu("source")
-        #textbutton _("幫  助") action Help()
-        textbutton _("離  開") action Quit(confirm=False)
 
 init -2 python:
 
@@ -329,33 +291,23 @@ init -2 python:
 #
 screen source():
     tag menu
-    window:
-        style "mm_root"
-    vbox:
-        text _("音樂素材來源：")
-        text _("HAL MIDI (http://halmidi.com/)")
-        text _("人物圖片來源：")
-        text _("女の子立ち絵(http://ngmyu.com/files/mt03.htm)")
-        text _("圖片來源：")
-        text _("http://gallery.artofgregmartin.com/tuts_arts/making_a_planet.html")
-        text _("http://4.bp.blogspot.com/_bvyOKnxfTr8/TOuScmTyUyI/AAAAAAAAALQ/KGNAsk 61JGE/s1600/18.+Inner+Planet+and+outer+planet.jpg")
-        text _("http://mcdonaldobservatory.org/images/news/releases/2002/d_Binary_Planet .jpg")
-        text _("http://upload.wikimedia.org/wikipedia/commons/8/89/Gl876_planet1_h.jpg")
-        text _("http://www.gps.caltech.edu/~mbrown/planetlila/lilalarge.jpeg")
-        text _("http://mygimptutorial.com/preview/the-ultimate-gimp-planet-tutorial.jpg")
-        text _("http://www.wallpaperbase.com/wallpapers/space/planets/planet_9.jpg")
-        text _("http://upload.wikimedia.org/wikipedia/commons/b/b4/Saturn_%28planet%29_large.jpg")
-        text _("http://2.bp.blogspot.com/__bqXP4eg7X8/TIgHU4hoLYI/AAAAAAAABV8/ VKqq1UTq5FQ/s1600/Venus-2.jpg")
-        text _("http://www.nasa.gov/centers/goddard/images/content/176205main_black _planet_full.jpg")
-        text _("https://www.flickr.com/photos/cerdesathi/51269722050")
+    add Transform("images/bgstar.jpg", xysize=(800, 600))
     frame:
-        style_group "gm_nav"
-        xalign .98
-        yalign .98
-        
-        has vbox      
-        textbutton _("Return") action Return()
-        
+        xalign .5
+        yalign .5
+        xsize 700
+        padding (26, 24)
+        vbox:
+            spacing 14
+            text "STAR PILOT 2 / 製作與素材" size 25 color "#8ae7f3"
+            text "原作：FIC\n科幻漫畫改版：四位人類女性船員、統一太空衣與全新星域美術。" size 19
+            text "女角原圖：女の子立ち絵(http://ngmyu.com/files/mt03.htm)"
+            text "本版視覺素材以 AI 生成並整合。\n音樂沿用原作：HAL MIDI（halmidi.com）。" size 19
+            text "真實天文知識與架空冒險並存；蟲洞航行、能源數值及外星文明屬遊戲設定。" size 18
+            text "天文參考：NASA Science / Black Holes、Exoplanets。" size 16
+            textbutton "返回" action Return() xalign 1.0
+
+
 ##############################################################################
 # Preferences
 #
@@ -403,7 +355,7 @@ screen preferences():
                 style_group "pref"
                 has vbox
 
-                textbutton _("Joystick...") action ShowMenu("joystick_preferences")
+                textbutton "減少閃光特效" action ToggleVariable("reduced_fx")
 
         vbox:
             frame:

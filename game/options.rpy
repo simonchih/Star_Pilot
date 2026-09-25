@@ -23,12 +23,12 @@ init -1 python hide:
     ## This controls the title of the window, when Ren'Py is
     ## running in a window.
 
-    config.window_title = "Star_Pilot"
+    config.window_title = "Star Pilot 2"
 
     # These control the name and version of the game, that are reported
     # with tracebacks and other debugging logs.
-    config.name = "Star_Pilot"
-    config.version = "1.0"
+    config.name = "Star Pilot 2"
+    config.version = "1.1"
 
     #########################################
     # Themes
@@ -275,16 +275,19 @@ init python:
     ## The name that's used for directories and archive files. For example, if
     ## this is 'mygame-1.0', the windows distribution will be in the
     ## directory 'mygame-1.0-win', in the 'mygame-1.0-win.zip' file.
-    build.directory_name = "Star_Pilot-1.0"
+    build.directory_name = "Star_Pilot_2-1.1"
 
     ## The name that's uses for executables - the program that users will run
     ## to start the game. For example, if this is 'mygame', then on Windows,
     ## users can click 'mygame.exe' to start the game.
-    build.executable_name = "Star_Pilot"
+    build.executable_name = "Star_Pilot_2"
 
     ## If True, Ren'Py will include update information into packages. This
     ## allows the updater to run.
     build.include_update = False
+    build.classify("art_refresh/**", None)
+    build.classify("game/art_tests.rpy", None)
+    build.classify("game/art_tests.rpyc", None)
     build.classify("migration/**", None)
     build.classify("tools/**", None)
     build.classify("game/data.rpa", None)
@@ -339,3 +342,6 @@ init python:
     
 # All assets are unpacked; use the editable files in game/images.
 define config.archives = []
+
+# App and taskbar icon; distribution icons live at the project root.
+define config.window_icon = "gui/window_icon.png"

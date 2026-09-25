@@ -1,0 +1,24 @@
+﻿Ren'Py 8.5.3.26051504 lint report, generated at: Fri Sep 25 20:13:24 2026
+
+
+Obsolete Image Manipulators:
+
+renpy/common/00themes.rpy:
+    * line    99 im.Twocolor
+    * line    99 im.Twocolor
+    * line    99 im.Twocolor
+    * line    99 im.Twocolor
+    * and 39 more.
+It is advised to set config.check_conflicting_properties to True.
+
+
+Statistics:
+
+The game contains 124 dialogue blocks, containing 278 words and 2,691
+characters, for an average of 2.2 words and 22 characters per block.
+
+The game contains 10 menus, 50 images, and 16 screens.
+
+
+Lint is not a substitute for thorough testing. Remember to update Ren'Py
+before releasing. New releases fix bugs and improve compatibility.

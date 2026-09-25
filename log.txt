@@ -1,33 +1,33 @@
-2026-09-25 11:20:27 UTC
+2026-09-25 12:19:05 UTC
 Windows-11-10.0.26200-SP0
 Ren'Py 8.5.3.26051504
 
-Early init took 46 ms
-Loading error handling took 18 ms
-Loading script took 98 ms
-Loading save slot metadata took 32 ms
+Early init took 50 ms
+Loading error handling took 19 ms
+Loading script took 108 ms
+Loading save slot metadata took 27 ms
 Loading persistent took 0 ms
-Running init code took 35 ms
-Loading analysis data took 3 ms
+Running init code took 533 ms
+Loading analysis data took 2 ms
 Analyze and compile ATL took 0 ms
-Reloading save slot metadata took 8 ms
-Dump and make backups took 37 ms
+Reloading save slot metadata took 11 ms
+Dump and make backups took 35 ms
 Cleaning cache took 0 ms
-Making clean stores took 0 ms
-Initial gc took 31 ms
+Making clean stores took 1 ms
+Initial gc took 34 ms
 DPI scale factor: 1.000000
 nvdrs: Loaded, about to disable thread optimizations.
 nvdrs: Disabled thread optimizations.
-Creating interface object took 305 ms
-Init translation took 0 ms
+Creating interface object took 369 ms
+Init translation took 1 ms
 Cleaning stores took 0 ms
-Load screen analysis took 12 ms
-Analyze screens took 1 ms
+Load screen analysis took 15 ms
+Analyze screens took 0 ms
 Save screen analysis took 0 ms
 Save pyanalysis took 0 ms
 Save bytecode took 0 ms
-Running _start took 0 ms
-Interface start took 163 ms
+Running _start took 1 ms
+Interface start took 198 ms
 
 Initializing gl2 renderer:
 primary display bounds: (0, 0, 1920, 1080)

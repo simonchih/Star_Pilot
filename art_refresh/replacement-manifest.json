@@ -1,0 +1,344 @@
+[
+  {
+    "file": "game/images/ac1.png",
+    "original_sha256": "63de64a4db7dcee622ff669a8e78e46bae968f1bd0c0e92c10d33494a3ef0b41",
+    "new_sha256": "b64ace53622434f83de0284525896abf56ff1c4e6b819b514c0ef81eda22fafe",
+    "changed": true
+  },
+  {
+    "file": "game/images/ac2.png",
+    "original_sha256": "50834c203bfd9704c6322e58a352f772f0e919617d7effa9a6b13736c5242c3d",
+    "new_sha256": "4598740dae2e24c2e6da1c54d0f21049f52e8e1b65afb9f399833134e34c8b61",
+    "changed": true
+  },
+  {
+    "file": "game/images/ac3.png",
+    "original_sha256": "c9242ad43205b3e8b3d3d55a4930d36a28f6cf1c1c143b3f0ac5da7a0929d13b",
+    "new_sha256": "496f92d9f27603b09ab785528edcadf1e02706056ccd62d235be47c01d4fd66d",
+    "changed": true
+  },
+  {
+    "file": "game/images/ap1.png",
+    "original_sha256": "f0ea2a952a4f22a3656befbdfedb7cb26a93b99ff8344cdcce6169fbb3b80f17",
+    "new_sha256": "46e3bd71108c7983b2b8c6c46ad72db9d4c76a7cb04156fc6736eb28445923c0",
+    "changed": true
+  },
+  {
+    "file": "game/images/ap10.png",
+    "original_sha256": "67548f93a40071be44112fe31cf85bdb5b069ebc4e5b4c9f7079bf131615f4c8",
+    "new_sha256": "497edb55eac4f89d93d455e356a7252d46f849edafa96dd5995c1d0cde89b53a",
+    "changed": true
+  },
+  {
+    "file": "game/images/ap11.png",
+    "original_sha256": "7f4579f4c8238e75f1babfde20536bd257ec662592b4f41fecb9899cde3f331e",
+    "new_sha256": "dc4bf18c1370bbdb82b13ca119bf9421f1253315a5631a0db288ed14113db239",
+    "changed": true
+  },
+  {
+    "file": "game/images/ap12.png",
+    "original_sha256": "be94b42ca0bea994b1416ea088f8bf5631d5a0173ea7666ea399934d1af603ea",
+    "new_sha256": "5ae710c1684560813218d4b3d5e27f68861a269fdce4ce2d5841bab21804ad05",
+    "changed": true
+  },
+  {
+    "file": "game/images/ap13.png",
+    "original_sha256": "1dfd89fdd323f81e8cd89773ea40d465f03a2e87129b85e6401a90ac4f3acb74",
+    "new_sha256": "0d37bbe0f19de37da6f0c3d7137d58014dd3e1bddcb653f7dae9d37fe90e8019",
+    "changed": true
+  },
+  {
+    "file": "game/images/ap14.png",
+    "original_sha256": "087195f0c73f895249aa1b92dc43998d91dc2844631c167351eb37e119464763",
+    "new_sha256": "f40c5a8028832290d5ef51a73ebe3f3d7ba9d1efb13907ae0b96a213bcfc8ee6",
+    "changed": true
+  },
+  {
+    "file": "game/images/ap15.png",
+    "original_sha256": "5f157882678af6e99bc6d743cca98ba16cd66ed5ec2d0bf29ec7915df6e2f69f",
+    "new_sha256": "87b495b66eba89f3506369b728c40216ee2c56fe549e2d8b404c4b2a71deb797",
+    "changed": true
+  },
+  {
+    "file": "game/images/ap16.png",
+    "original_sha256": "83124af152d0f819e3e752f1e855d357dac6ed98ff6fd2e096fdd11c8e261b39",
+    "new_sha256": "c38791c65f30fa712ce841a058ce516761c78b5ab5fc9c1d474a4e426b6016e3",
+    "changed": true
+  },
+  {
+    "file": "game/images/ap17.png",
+    "original_sha256": "a31455567faf47ae16662f4554fe6c5f6c8f74320278030c132093adb883cd62",
+    "new_sha256": "5256e053eb209a127337516cf242d302b76d4b016fe7993746657b737b3939fc",
+    "changed": true
+  },
+  {
+    "file": "game/images/ap2.png",
+    "original_sha256": "ce91958fdeee82e1efb824dec58750fe2721c0bc475dee20279459350be7ed76",
+    "new_sha256": "78569243f909591bef3a16549d89a495727b86d6eb9962b92de6a27b0f2a89c1",
+    "changed": true
+  },
+  {
+    "file": "game/images/ap3.png",
+    "original_sha256": "8aeb403b47f799d922cb13c1ad7f31ea7ef5cb8357ed4812c421344572fddd1d",
+    "new_sha256": "a281c182a71369af5fee731c14a49f881e55cce9db7af71449c7c2eadcb3b931",
+    "changed": true
+  },
+  {
+    "file": "game/images/ap4.png",
+    "original_sha256": "eab2159036a22d9a45400c92a17ce9efc51bb427e6a3ae4bc20f302a6512fe1c",
+    "new_sha256": "dc3fcbb38057bd5bb049387049f0b8b317fc23e697d59e18a7109da64fdf889b",
+    "changed": true
+  },
+  {
+    "file": "game/images/ap5.png",
+    "original_sha256": "777057396d2d3ca4823e0b6a26dbc03c3e055a502059b6550e51ed75caece2ae",
+    "new_sha256": "946fef93828b06653d653f6f0d28b2a3532ad50c7b13e166666136f689e70fd7",
+    "changed": true
+  },
+  {
+    "file": "game/images/ap6.png",
+    "original_sha256": "1cb50d531b87c2679755f36eb5a7a3f578124a5b42fea11dde7dbc9577214e02",
+    "new_sha256": "7987db6fd331b38710ef6d03f87d1121ce9b8aa2879029e84fbb8f0ce78dbdef",
+    "changed": true
+  },
+  {
+    "file": "game/images/ap7.png",
+    "original_sha256": "3161a7a311ff4d08e410790656e09fad9c5dd9117c1ac5b5cbfa1d70fb95f9ff",
+    "new_sha256": "eab3c4056498d359e4fd58b12a4c9e29cd4e5b0f997f7022692c9fe46f32eeea",
+    "changed": true
+  },
+  {
+    "file": "game/images/ap8.png",
+    "original_sha256": "08ea898ddaf54589035c8b6b03e9724c32d65bec9bf2dd537d7f6361760df6b7",
+    "new_sha256": "5ffa6bfdacab7894e09d5e8dc53b96cab85f1fb45030800ef2c3c0ca7253217f",
+    "changed": true
+  },
+  {
+    "file": "game/images/ap9.png",
+    "original_sha256": "71ff909eedd06dacbf64f55e5a4ee38e8d575df6abc9197efc45b94dcd0b940f",
+    "new_sha256": "f8c7a8ff37a2d8a934872305784bac74c2c7378c08168e1518538ba49a7a4117",
+    "changed": true
+  },
+  {
+    "file": "game/images/bgstar.jpg",
+    "original_sha256": "9d239549979524cf416a530975e99b5e488e1ef4a44f17d4660e4e8e8af54a0d",
+    "new_sha256": "4db30ec8ffb080886c99b44afc886e85b95cb3bb0271a588f982df39f2632874",
+    "changed": true
+  },
+  {
+    "file": "game/images/blackh.png",
+    "original_sha256": "21fb2b68403ccec30d41e8a59fe648e72ab399036440047b628765ad412a320e",
+    "new_sha256": "e230556e0014c27e2aedec0f88daea06553f6fd4ac94ea20073c6a106b0e306a",
+    "changed": true
+  },
+  {
+    "file": "game/images/c1.png",
+    "original_sha256": "c84f95ab7add6c0d77b091f0e031bfd106d005dee580296bdcac18b0e0c39654",
+    "new_sha256": "d9b2e527796851e5c6816f75936c41cce30bc0e1a7079a36e10b82e39e1d529b",
+    "changed": true
+  },
+  {
+    "file": "game/images/c2.png",
+    "original_sha256": "bec8dd334e7c4e0f652a5b008fa1be648949448572ad5a47c893d21a36c824cf",
+    "new_sha256": "00be3dba73771eed6d5e81886a95e23a2a88764d5beb976b5b9c83f910516be3",
+    "changed": true
+  },
+  {
+    "file": "game/images/c3.png",
+    "original_sha256": "9257429824e5b30caca5a20a06cb50fd3eb011d99a20b2621b0e0b45a696b7d1",
+    "new_sha256": "14ad46301a8997713e7bed8213b56f375cde15803b5900a96ca9e66f362c1dc8",
+    "changed": true
+  },
+  {
+    "file": "game/images/c4.png",
+    "original_sha256": "b031302c83a92b1fecb61b4b7ece8096bc82abc29c8bf0c3e797ed3af3da7590",
+    "new_sha256": "4da72a490872d780addf0ed6d4d26309e0133de121efeeae498913c86965e92f",
+    "changed": true
+  },
+  {
+    "file": "game/images/casino.png",
+    "original_sha256": "42132b550e3f774a7a5ea701fd0b5f87e94bd2f5eee895d2a98edf5a913b2397",
+    "new_sha256": "075cb0d059ccb3867c7440db57b4aba7e1f420f7de9a25fb4a6518bc668a36a5",
+    "changed": true
+  },
+  {
+    "file": "game/images/chara1AL.png",
+    "original_sha256": "5c3f1841554ccc93ad7ce43ffcd70588838705c9d7b852497edbc3badc7dee63",
+    "new_sha256": "d9b2e527796851e5c6816f75936c41cce30bc0e1a7079a36e10b82e39e1d529b",
+    "changed": true
+  },
+  {
+    "file": "game/images/chara1BU0.png",
+    "original_sha256": "316d4ad1483fac7b593bb0ad38e313f8bc67523f76671ddf9c1771e7def9544d",
+    "new_sha256": "d9b2e527796851e5c6816f75936c41cce30bc0e1a7079a36e10b82e39e1d529b",
+    "changed": true
+  },
+  {
+    "file": "game/images/chara1BU1.png",
+    "original_sha256": "07fe7913d8c67b7ace79050b707eca1de813a0c25ed7f7004046939b602c7428",
+    "new_sha256": "0dcb43bae269fb39cb1c2ed0cf8414685dc52770011a20241e4045b2556a19fc",
+    "changed": true
+  },
+  {
+    "file": "game/images/chara1BU2.png",
+    "original_sha256": "4d02dfc86bd574a16fb151f915e347104d8097997e94d64c529dc50557bfc9d3",
+    "new_sha256": "da04022d6f256e4ed100a37d2183c8b46ec7abde1ff437eda47031fda29b41e2",
+    "changed": true
+  },
+  {
+    "file": "game/images/chara1BU3.png",
+    "original_sha256": "250a0c382435275975b54eb7fafc2b39836bd2616555ce0998b2a13be1e85317",
+    "new_sha256": "09cf710978788f18225085ec6b5a913ad63e05d602dd7f5a624eefca42d7b82d",
+    "changed": true
+  },
+  {
+    "file": "game/images/chara2AL.png",
+    "original_sha256": "12c7445e657911e4665f5210b178c01081999f14e737ab0a368db2ee16e28a82",
+    "new_sha256": "00be3dba73771eed6d5e81886a95e23a2a88764d5beb976b5b9c83f910516be3",
+    "changed": true
+  },
+  {
+    "file": "game/images/chara2BU.png",
+    "original_sha256": "b87c8e925696a70d33b3cd5fd11a25107d919c97a1ed68a64a3d36414892a72d",
+    "new_sha256": "00be3dba73771eed6d5e81886a95e23a2a88764d5beb976b5b9c83f910516be3",
+    "changed": true
+  },
+  {
+    "file": "game/images/chara3AL.png",
+    "original_sha256": "db46d18100e2a0a2d193102017dd829b7a1375f7b1236e0a4818b38452dcb062",
+    "new_sha256": "14ad46301a8997713e7bed8213b56f375cde15803b5900a96ca9e66f362c1dc8",
+    "changed": true
+  },
+  {
+    "file": "game/images/chara3BU.png",
+    "original_sha256": "aa8706e01bd49daff3aa395d518b1639a8b0de16c0a043db0fa45d815ebb5a66",
+    "new_sha256": "14ad46301a8997713e7bed8213b56f375cde15803b5900a96ca9e66f362c1dc8",
+    "changed": true
+  },
+  {
+    "file": "game/images/chara4AL.png",
+    "original_sha256": "39fb7714cfe3d1bc8e4b76e04623c995d382fe402a6a91f7b144299ce08199b5",
+    "new_sha256": "4da72a490872d780addf0ed6d4d26309e0133de121efeeae498913c86965e92f",
+    "changed": true
+  },
+  {
+    "file": "game/images/chara4BU.png",
+    "original_sha256": "56b155c9519a4b17c3bb8b1463f354028830039cd19e0585d81d085ee010d877",
+    "new_sha256": "4da72a490872d780addf0ed6d4d26309e0133de121efeeae498913c86965e92f",
+    "changed": true
+  },
+  {
+    "file": "game/images/earth.jpg",
+    "original_sha256": "84e775e85c7255233e4c75670083f00301bc16d150f0f7957eb358227bd31256",
+    "new_sha256": "3fe90403bed655bcbbd8e9130cd49917aa06f335a2df76b94083f1aac9707ee3",
+    "changed": true
+  },
+  {
+    "file": "game/images/p1.jpg",
+    "original_sha256": "a080de326c5ed009c4a49ac0132a3ae20781c46b3a1d08ad47d38ff832e4c590",
+    "new_sha256": "a3b5067c32a67cc767c374f0cab250cfbc463d5fe29910cb6aff9b16e2e1884a",
+    "changed": true
+  },
+  {
+    "file": "game/images/p10.jpg",
+    "original_sha256": "2a286133f336616455909b0b0771ab7476beff01cea68b42c2a407cadd506f83",
+    "new_sha256": "6d1a30f49d83a4d312f68ef79b664ee050f0e1283f91ef035782f066c7e29c89",
+    "changed": true
+  },
+  {
+    "file": "game/images/p11.jpg",
+    "original_sha256": "924baab581d31fff49fb299a28a2660308daec4d9c423551c87936bff72ef6c4",
+    "new_sha256": "0c71247aa4580954e849ccc634cc70adc94925a8cc2035df1e8da00ac5cb28ec",
+    "changed": true
+  },
+  {
+    "file": "game/images/p12.jpg",
+    "original_sha256": "6ade0e9430ff8ec23d741b164c7f889ecf953d0fb6326b5cc95e7479d45ad743",
+    "new_sha256": "0b3eb30b9dd74b458aabd2bd0f461f234d0ac21737aa24ec5ade85faf14d18b6",
+    "changed": true
+  },
+  {
+    "file": "game/images/p13.jpg",
+    "original_sha256": "b5b7f0059e3bad59455e4cab71b44d97448b233bb8a19631668c6d6379f52f98",
+    "new_sha256": "57ad36b4c270a6657aec03c9b2b0c1110c5e6c8cc7c877ea1ca3d8acd483b875",
+    "changed": true
+  },
+  {
+    "file": "game/images/p2.jpg",
+    "original_sha256": "b036321bd07419340dea65a920c852cecfc10c44c1b1936cb01499da0d8a7c27",
+    "new_sha256": "fbd52229af5163c9bfbe3dfee3b2edecf087622ccebe5ff040d39c108fe74ccb",
+    "changed": true
+  },
+  {
+    "file": "game/images/p3.jpg",
+    "original_sha256": "8f53108058abc7d649f0d27e2dd08b212d01e2449542981ad9a4b202921b819c",
+    "new_sha256": "205265256a5876afc6b417eea29320a22ef52d23a4c9e17050a1e434ce6b8a6f",
+    "changed": true
+  },
+  {
+    "file": "game/images/p4.jpg",
+    "original_sha256": "9b01b9a4f9a918e20110554b66824f7675b57b0c609ac3559ad10b481a28931b",
+    "new_sha256": "706fece55856d8e2ab564bb2d8510f3ac18be97aa4d531e7e6c83ccf122671c2",
+    "changed": true
+  },
+  {
+    "file": "game/images/p5.jpg",
+    "original_sha256": "823651b61daa58d1ba68a8b1c1eeb84e9d5676efe8f48003385455bab87c53fc",
+    "new_sha256": "a3c4feb118c1764138a697990214a91a53aa0110e3d12df1783754c18215fa90",
+    "changed": true
+  },
+  {
+    "file": "game/images/p6.jpeg",
+    "original_sha256": "2d324f2d6d12956f9b7a9acf6aab8e3be9794f9b4b26390ffa1736221ac6d91a",
+    "new_sha256": "774236a51595c4bb0d50b1c1cc7bf80543e6979280b5d2147923bd8839e4b31d",
+    "changed": true
+  },
+  {
+    "file": "game/images/p7.jpg",
+    "original_sha256": "cb3821c5106507e7135d9977b0b0bbae14a323ff1fe4d83936c8d345f5f687eb",
+    "new_sha256": "c0c2f56afabe51d8c9226a7ef0199f6c499ae2905d3188b0cc18e181f76716a2",
+    "changed": true
+  },
+  {
+    "file": "game/images/p8.jpg",
+    "original_sha256": "f2e282a5bc5cdf8225f39df93ab740066ce18a5819ede719cb02d25e7d11370a",
+    "new_sha256": "3c64611e405b4eeb335727f9296e20e0caa88ac87ccd60dae68f8ae11b2a124d",
+    "changed": true
+  },
+  {
+    "file": "game/images/p9.jpg",
+    "original_sha256": "99fba875e6b2b8e4aa5c4e76821ffa32c649dda0933018d716fadf77fe159156",
+    "new_sha256": "7c2df22d81d65e22756bf71a7303f1e35e1202097461f0b10e3b1bec9ab1874f",
+    "changed": true
+  },
+  {
+    "file": "game/images/paris.jpg",
+    "original_sha256": "9fd640f9e7309827b12ce5d7c44c214d0f268778898ce85dc7979a1b53528c54",
+    "new_sha256": "ffbecb5beba14a4b7ef0458d793ec4b5d1242f8cb3ff12483339a29b97846f02",
+    "changed": true
+  },
+  {
+    "file": "game/images/star.png",
+    "original_sha256": "cdee30ace15f98f26856d8ec946cd6f3d1f3e0e945c13d21aa04c50dd3b5a787",
+    "new_sha256": "95912ac6b9c875fd801e00ba1ef7642350c2ea56cdbb3e39a8f79d1d1bcff531",
+    "changed": true
+  },
+  {
+    "file": "game/images/u1.jpg",
+    "original_sha256": "c66d970cde15c72b302a87d6b5c3f6929170bb3bec8785709a3b3dba44f1adbb",
+    "new_sha256": "bf38b5ce4f1a737132b34df112a39b6426a907abe2df23acebc815cb4bc82d4d",
+    "changed": true
+  },
+  {
+    "file": "game/images/zerg.jpg",
+    "original_sha256": "e1251a8e8e038eea1ee3a62fe93c5b19814a74b5f6b56805c2ee5a71629eeccf",
+    "new_sha256": "38bce20d6a11d973535e06bcf48aa293fd3a93d63abe69d03782ad24749a85b8",
+    "changed": true
+  },
+  {
+    "file": "game/images/zerg2.png",
+    "original_sha256": "b5b7e624670d089457e790383cb36cb574d8868ea5b71de4531406eaf2597087",
+    "new_sha256": "ec07990ed8588060e500c9605d7d0c34e6eca5d0bf3c6ecbf97edb892ad4c8df",
+    "changed": true
+  }
+]
