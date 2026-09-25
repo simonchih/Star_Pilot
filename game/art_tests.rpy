@@ -15,14 +15,14 @@ init python:
         store.store_oil = True
         store.pbuy = False
         store.Display_Status = True
-        store.iname = "測試艦長"
-        store.shipname = "星辰號"
-        store.n = "測試星"
+        store.iname = "Test Captain"
+        store.shipname = "Starlight"
+        store.n = "Test Planet"
         store.p = ""
         store.pmoney = 2000
         store.r = sector
         store.discovered_worlds = set()
-        store.sector_title = sector_records.get(sector, ("深空事件", ""))[0]
+        store.sector_title = sector_records.get(sector, ("Deep Space Encounter", ""))[0]
 
 label _art_event_stop:
     $ art_event_complete = True
@@ -32,7 +32,7 @@ label _art_event_stop:
 label _art_crew_preview:
     scene bg universe
     show expression crew_sprite("images/chara%dAL.png" % (preview_index + 1)) as preview_crew at right
-    $ renpy.say([e, m, s, j][preview_index], "太空衣氣密正常，生命維持系統在線。艦長，我們已準備好探索下一片星域。")
+    $ renpy.say([e, m, s, j][preview_index], "Suit seals secure. Life support online. Captain, we're ready to explore the next sector.")
     pause
     return
 
@@ -60,7 +60,7 @@ testsuite art_review:
         advance until screen "choice" or eval art_event_complete
         if eval sector == 14:
             assert eval renpy.showing("bg casino")
-            click "算了，下次吧"
+            click "Maybe next time"
         elif eval sector == 15:
             assert eval renpy.showing("bg zerg")
         elif eval sector == 16:
@@ -74,10 +74,10 @@ testsuite art_review:
         elif eval sector == 20:
             assert eval renpy.showing("bg ac3")
         elif eval sector == 21:
-            click "購買"
+            click "Buy"
             assert eval (ship == 200 and money == 95000)
         elif eval sector == 22:
-            click "是"
+            click "Yes"
             assert eval (ship == 300 and money == 70000)
         elif eval sector == 23:
             assert eval (ship < 150 and renpy.showing("bg zerg2"))
@@ -97,18 +97,18 @@ testsuite art_review:
     testcase landed_actions:
         $ art_test_state()
         run Jump("onp")
-        click "購買經營權"
+        click "Buy operating rights"
         advance until screen "choice"
         assert eval (pbuy and add_money == 100 and money == 98000)
-        click "探堪能源"
+        click "Prospect for energy"
         advance until screen "choice"
         assert eval hp == 80
-        click "放假去"
+        click "Take shore leave"
         advance until screen "choice"
         assert eval hp == 100
-        click "去廚房"
+        click "Visit the kitchen"
         advance until screen "choice"
-        click "做的好吃，真是難得的美味"
+        click "Delicious! A real treat."
         advance until screen "choice"
         assert eval money == 94300
 
@@ -117,9 +117,9 @@ testsuite art_review:
         $ power = 60000
         run Jump("major")
         advance until screen "choice"
-        click "是"
+        click "Yes"
         advance until screen "choice"
-        click "捨身救人，選擇自己以外的人"
+        click "Sacrifice myself to save a crewmate"
         advance until screen "send_detective_screen"
         screenshot "rescue.png"
         drag pos (120, 130) to pos (470, 170)
@@ -137,7 +137,7 @@ testsuite art_review:
         $ art_test_state()
         run Jump("onp")
         run ShowMenu("preferences")
-        click "減少閃光特效"
+        click "Reduce Flashes"
         assert eval reduced_fx
         run Return()
         run ShowMenu("source")

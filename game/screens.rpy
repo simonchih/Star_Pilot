@@ -40,7 +40,7 @@ screen choice(items):
         padding (18, 16)
         vbox:
             spacing 8
-            text "艦長，請下達指令" size 18 color "#76dfed"
+            text "Your orders, Captain?" size 18 color "#76dfed"
             for item in items:
                 if item.action:
                     textbutton item.caption:
@@ -145,14 +145,14 @@ screen main_menu():
             spacing 9
             text "DEEP SPACE CHRONICLES" size 12 color "#79d8ed"
             text "STAR\nPILOT 2" size 51 bold True color "#f3faff"
-            text "星際迷航員 · 歸航計畫" size 19 color "#a8daee"
+            text "The Journey Home" size 19 color "#a8daee"
             null height 15
-            textbutton "開始遊戲" action Start() xfill True
-            textbutton "載入遊戲" action ShowMenu("load") xfill True
-            textbutton "偏好設定" action ShowMenu("preferences") xfill True
-            textbutton "製作與素材" action ShowMenu("source") xfill True
-            textbutton "離開" action Quit(confirm=True) xfill True
-    text "探索未知星域，帶領妳們平安返航。" xpos 26 ypos 557 size 17 color "#c5e8f4"
+            textbutton "Start Game" action Start() xfill True
+            textbutton "Load Game" action ShowMenu("load") xfill True
+            textbutton "Preferences" action ShowMenu("preferences") xfill True
+            textbutton "Credits & Assets" action ShowMenu("source") xfill True
+            textbutton "Quit" action Quit(confirm=True) xfill True
+    text "Explore uncharted space. Bring your crew home safely." xpos 26 ypos 557 size 17 color "#c5e8f4"
 
 
 init -2 python:
@@ -299,13 +299,13 @@ screen source():
         padding (26, 24)
         vbox:
             spacing 14
-            text "STAR PILOT 2 / 製作與素材" size 25 color "#8ae7f3"
-            text "原作：FIC\n科幻漫畫改版：四位人類女性船員、統一太空衣與全新星域美術。" size 19
-            text "女角原圖：女の子立ち絵(http://ngmyu.com/files/mt03.htm)"
-            text "本版視覺素材以 AI 生成並整合。\n音樂沿用原作：HAL MIDI（halmidi.com）。" size 19
-            text "真實天文知識與架空冒險並存；蟲洞航行、能源數值及外星文明屬遊戲設定。" size 18
-            text "天文參考：NASA Science / Black Holes、Exoplanets。" size 16
-            textbutton "返回" action Return() xalign 1.0
+            text "STAR PILOT 2 / CREDITS & ASSETS" size 25 color "#8ae7f3"
+            text "Original game: FIC\nSci-fi comic edition: four human women, matching spacesuits, and all-new planetary art." size 19
+            text "Original character art: Girl Standing Sprites\n(http://ngmyu.com/files/mt03.htm)"
+            text "Visual assets generated with AI and integrated for this edition.\nOriginal music retained: HAL MIDI (halmidi.com)." size 19
+            text "Real astronomy meets fictional adventure. Wormhole travel, energy values, and alien civilizations are game concepts." size 18
+            text "Astronomy references: NASA Science / Black Holes, Exoplanets." size 16
+            textbutton "Return" action Return() xalign 1.0
 
 
 ##############################################################################
@@ -355,7 +355,7 @@ screen preferences():
                 style_group "pref"
                 has vbox
 
-                textbutton "減少閃光特效" action ToggleVariable("reduced_fx")
+                textbutton "Reduce Flashes" action ToggleVariable("reduced_fx")
 
         vbox:
             frame:

@@ -6,7 +6,7 @@
 # Declare characters used by this game
 default show_button_game_menu = False
 default Display_Status = False
-default iname = "賽門"
+default iname = "Simon"
 define captain = Character("iname", dynamic=True)
 
 #define e = Character('Emma', color="#c8ffc8")
@@ -25,8 +25,8 @@ define j = Character('Jamy', color = "1393ec",
     window_left_padding=192, show_side_image=crew_portrait("images/c4.png"))
 
 init:
-    $ style.default.font = "wqy-zenhei.ttc"
-    $ style.default.language = "eastasian"
+    $ style.default.font = "DejaVuSans.ttf"
+    $ style.default.language = "western"
 
 init python:
     import string
@@ -137,10 +137,10 @@ init python:
         return name
 
     def Random_Food():
-        f = ['蔥爆', '照燒', '番茄', '蝦仁', '紅燒', '什錦', '泰式', '日式', '韓式','酸辣','中華','蠔油', '咖哩', '麻油', '蔥蒜', '紅油', '台式', '滑蛋', '']
-        m = ['牛肉', '牛腩', '牛雜', '牛排', '牛小排', '雞肉', '雞排','豬肉', '豬排','豬腳','羊肉','羊排', '煎魚','鮭魚','魚排','叉燒','鴨肉','鵝肉','蛇肉','蛙肉','排骨','鹿肉','鹿排','控肉']
-        l = ['飯', '麵', '東粉', '麵線', '三明治', '河粉', '漢堡', '鍋']
-        return renpy.random.choice(f)+renpy.random.choice(m)+renpy.random.choice(l)
+        f = ['scallion', 'teriyaki', 'tomato', 'shrimp', 'braised', 'mixed', 'Thai-style', 'Japanese-style', 'Korean-style', 'hot-and-sour', 'Chinese-style', 'oyster sauce', 'curry', 'sesame oil', 'garlic and scallion', 'chili oil', 'Taiwanese-style', 'soft egg', '']
+        m = ['beef', 'beef brisket', 'beef offal', 'steak', 'beef short rib', 'chicken', 'chicken cutlet', 'pork', 'pork chop', 'pork trotter', 'lamb', 'lamb chop', 'pan-fried fish', 'salmon', 'fish fillet', 'char siu', 'duck', 'goose', 'snake', 'frog', 'spare rib', 'venison', 'venison steak', 'braised pork']
+        l = ['rice', 'noodles', 'glass noodles', 'vermicelli', 'sandwich', 'rice noodles', 'burger', 'hot pot']
+        return ' '.join(part for part in (renpy.random.choice(f), renpy.random.choice(m), renpy.random.choice(l)) if part)
         
 image bg universe = Transform("images/u1.jpg", xysize=(800, 600))
 image bg p1 = Transform("images/p1.jpg", xysize=(800, 600))
@@ -209,72 +209,72 @@ label start:
         first_r24 = True
         first_r25 = True
         Display_Status = False
-        status = 'MONEY=%d, POWER=%d, SHIP=%d, HP=%d, 資產=%d' % (money, power, ship, hp, add_money)
+        status = 'MONEY=%d, POWER=%d, SHIP=%d, HP=%d, INCOME=%d' % (money, power, ship, hp, add_money)
     play music "hf07.mp3"
     scene bg universe
     with sector_dissolve
     $ discovered_worlds = set()
-    $ sector_title = "深空航道"
+    $ sector_title = "Deep Space Route"
     $ show_button_game_menu = False #For debug only
 label first_time:
     $ p = ""
     $ year = renpy.random.randint(10000, 90000)
-    centered "西元 [year] 年，在浩瀚無際的宇宙中…"
+    centered "The year is [year] AD. Somewhere in the vastness of space..."
     $ shipname = Random_Name(1, True)
-    e1 "歡迎來到 [shipname] 號太空船！我是庶務長。艦長，您剛從冬眠系統中醒來，小心別著涼了哦。"
-    e1 "太空衣的氣密與氧氣循環都正常。青色燈條代表生命維持系統在線，我們會陪您一起回家。"
-    e1 "請問艦長，您還記得自己的名字是？"
-    $ iname = renpy.input("請輸入英文名字?") or "賽門"
+    e1 "Welcome aboard the [shipname]! I'm your quartermaster. You've just woken from cryosleep, Captain. Keep warm!"
+    e1 "Suit seals and oxygen circulation are normal. The cyan lights mean life support is online. We'll get home together."
+    e1 "Captain, do you remember your name?"
+    $ iname = renpy.input("Enter a name:") or "Simon"
     show girl1 happy at right
-    captain "我當然記得我的名字叫 [iname]，謝謝。"
+    captain "Of course I remember. My name is [iname], thank you."
     hide girl1 happy
-    e1 "再請問艦長，您知道現在是西元幾年麼？"
-    $ iyear = renpy.input("請輸入西元年份?", allow="0123456789", length=5) or "2011"
+    e1 "One more question, Captain. Do you know what year it is?"
+    $ iyear = renpy.input("Enter the year (AD):", allow="0123456789", length=5) or "2011"
     $ iyear = int(iyear)
     $ Display_Status = True
     if iyear == year:
-        e1 "不管您怎麼知道的，艦長您記得不錯"
+        e1 "However you knew that, your memory is spot on, Captain."
     else:
         show girl1 sad at right
-        e "不對哦，現在是西元[year]年才對。"
+        e "Not quite. It's actually [year] AD."
         $ hp -= 20
         " HP = [hp] (-20)"
         hide girl1 sad
-    e "艦長，還有問題的話，可以請問學務長哦"
+    e "If you have any more questions, Captain, our training officer can help."
     menu:
-        "找學務長":
+        "Talk to the training officer":
             show girl4 normal
-            j "我是學務長，Jamy"
-            j "首先我來說明一下，本艦[shipname]的目的是返回地球。"
-            j "我們正尋找通往地球的躍遷窗口。蟲洞航行是這艘船的科幻技術，不是已經證實的現實交通方式。"
-            j "不過找到回地球的天然蟲洞，機率比中樂透還低"
-            j "所以需要收集POWER 60000來開啟蟲洞"
-            j "另外艦上人員有Emma, Selena, Mary 和我Jamy"
-            j "Selena是艦上的大副，Mary是主廚"
-            j "艦長，您還有其它問題麼？"
+            j "I'm Jamy, your training officer."
+            j "First things first: our mission aboard the [shipname] is to return to Earth."
+            j "We're seeking a jump window to Earth. This ship's wormhole drive is science fiction, not a proven means of travel."
+            j "But finding a natural wormhole to Earth is less likely than winning the lottery."
+            j "That's why we need to collect 60,000 POWER to open a wormhole ourselves."
+            j "Our crew consists of Emma, Selena, Mary, and me, Jamy."
+            j "Selena is our first officer, and Mary is our chef."
+            j "Any other questions, Captain?"
             menu:
-                "太空衣有哪些功能？":
-                    j "我們穿的是同系列艙外太空衣：白色外甲保護身體，深藍關節層方便活動，頭盔內循環供氧。"
-                    j "手腕顯示氧量與輻射讀數。漂亮的星球不一定適合呼吸，所以登陸前別急著打開面罩。"
-                "我要更改艦名":
-                    $ shipname = renpy.input("請輸入英文名字?") or "企業號"
-                    captain "艦名改成[shipname]"
-                "沒問題了，謝謝":
+                "What can our spacesuits do?":
+                    j "Our matching EVA suits have white protective armor, flexible navy joints, and helmets with circulating oxygen."
+                    j "Your wrist display tracks oxygen and radiation. A beautiful planet may have unbreathable air. Keep your visor shut until we've checked."
+                "Rename the ship":
+                    $ shipname = renpy.input("Enter a name:") or "Enterprise"
+                    captain "Our ship is now called the [shipname]."
+                "That's all, thank you":
                     pass
             hide girl4 normal
-        "去艦長室":
+        "Go to the captain's quarters":
             pass
 label major:
     if power >= 60000:
         show girl3 normal at right
         show girl1 happy at left
-        s "是否要用能量開啟通往地球的蟲洞？"
+        s "Shall we use our power to open a wormhole to Earth?"
         menu:
-            "是":
+            "Yes":
                 $ n = 'earth'
                 play music "h55.mp3"
                 jump find_star
-            "否":
+            "No":
                 hide girl1 happy
                 hide girl3 normal                
     python:
@@ -287,20 +287,20 @@ label major:
     if n != 'earth':
         jump random_bg
     else:
-        e "航行了那麼久，終於發現可到地球的蟲洞！"      
+        e "After all this traveling, we've finally found a wormhole to Earth!"
 label find_star:    
     if n == 'earth':
         scene bg earth
-        $ sector_title = "地球 / 歸航"
+        $ sector_title = "Earth / Homecoming"
         play sound "audio/warp.wav"
         with (sector_dissolve if reduced_fx else jump_flash)
-        e "來到地球，我們的家了。藍色海洋和白色雲帶……這次星圖與光譜都確認無誤。"
+        e "Earth. We're home. Blue oceans and white clouds... This time, the star charts and spectral readings both confirm it."
         show girl1 all at left
-        e " [iname]艦長，恭喜您~"
+        e "Congratulations, Captain [iname]!"
         show girl2 all
-        m "[iname]艦長，回去有機會一起用餐吧"
+        m "Captain [iname], let's have dinner together once we're back."
         show girl3 all at right
-        s "[iname]艦長，這陣子您辛苦了"
+        s "Thank you for getting us through this, Captain [iname]."
         hide girl1 all
         show girl4 all at left
         j "[iname], I love you."
@@ -308,78 +308,78 @@ label find_star:
         show expression (StarField().sm) as starfield   
         play sound "audio/alert.wav"
         with (sector_dissolve if reduced_fx else alert_flash)
-        "警報劃破艦橋的寂靜。躍遷留下的結構損傷正在擴大，救生艙啟動緊急程序。"
-        s "艦長，發生緊急事件，必需使用僅能容納一人的救生船逃難"
-        s "請問您要選誰逃離？"
+        "An alarm shatters the silence on the bridge. Structural damage from the jump is spreading. The escape pod activates its emergency sequence."
+        s "Captain, it's an emergency! We have to evacuate, but the escape pod only holds one person."
+        s "Who will you choose to escape?"
         hide girl2 all
         hide girl3 all
         hide girl4 all
         menu:
-            "自己":
+            "Save myself":
                 $ i = renpy.random.choice([0,1])
                 if i == 0:
                     jump end
                 else:
                     show girl1 angry
-                    e "艦長，你說什麼!!#!@#$@^!"
-                    "船上開始一團混亂，大家爭著上船，誰也不讓誰!!!"
+                    e "Captain, what did you just say?!"
+                    "Chaos erupts as everyone fights for the escape pod. No one will back down!"
                     $ ship = 0
                     "SHIP = [ship]"
                     jump end
-            "捨身救人，選擇自己以外的人":
+            "Sacrifice myself to save a crewmate":
                 jump special
     else:
         if r in sector_records:
             $ sector_title = sector_records[r][0]
             show screen sector_scan
-            e "發現[n]星。這片區域，暫時命名為「[sector_title]」。"
+            e "We've discovered [n]. We're provisionally naming this region [sector_title]."
             if r not in discovered_worlds:
                 $ discovered_worlds.add(r)
                 $ survey_note = sector_records[r][1]
                 j "[survey_note]"
         else:
-            e "發現[n]星"
+            e "We've discovered [n]."
         #e "[p]" 
     menu:
-        "準備登陸~":
+        "Prepare to land":
             $ pmoney = renpy.random.choice([1000, 2000, 3000, 4000, 5000, 6000, 7000, 8000, 9000, 10000])
             show girl3 normal at right
-            s "準備接近[n]星。登陸艙或觀測平台已待命，先完成環境掃描再開艙。"
+            s "Approaching [n]. The lander or observation platform is ready. Finish the environmental scan before opening the hatch."
             hide girl3 normal
             jump onp
-        "繼續在宇宙中航行":
+        "Continue the voyage":
             jump major
 label end:
-    "航行了[distance]光年…"
+    "We traveled [distance] light-years..."
     if money <= 0:
         show girl1 angry at right
-        e "艦長，我們窮到要賣[shipname]了"
+        e "Captain, we're so broke we'll have to sell the [shipname]."
         "GAME OVER"
     elif ship <= 0:
         show girl1 sad at right
-        e "艦長，[shipname]已經不行了…"
+        e "Captain, the [shipname] can't hold together any longer..."
         "GAME OVER"
     elif power <= 0:
         show girl1 angry at right
-        e "艦長，都是您不注意能源的使用，現在我們只能困在宇宙中，哪兒也去不了"
+        e "Captain, you should have watched our power reserves. Now we're stranded in space with nowhere to go."
         "GAME OVER"
     else:
-        "製作者： FIC"
+        "Created by FIC"
         "THE END"
     return
 
 label onp:
          menu:
-             "去廚房":
+             "Visit the kitchen":
                  jump kitchen
-             "探堪能源" if store_oil == True:
+             "Prospect for energy" if store_oil == True:
                  if hp < 20 or money < 2000:
-                     e "無法執行"
+                     e "We don't have enough health or money for that."
                      " HP = [hp], MONEY = [money]. (HP<20 or MONEY<2000)"
                      jump onp
                  elif store_oil == False:
                      show girl1 sad
-                     e "這個星球已經沒有能源了"
+                     e "There's no usable energy left on this planet."
                      hide girl1 sad
                      jump onp
                  else:
@@ -390,17 +390,17 @@ label onp:
                      if i == 0:
                          $ store_oil = False
                          show girl1 normal at right
-                         e "能源探堪完成，此星球已沒所需能源"
+                         e "Survey complete. This planet has no more of the energy resources we need."
                          hide girl1 normal
                      else:
                          $ power += i
-                         e "發現[i]能源"
+                         e "We've found [i] units of energy."
                          " POWER = [power] (+[i]), MONEY = [money] (-2000), HP = [hp] (-20)"
                      jump onp
-             "放假去" if money >= 1500:
+             "Take shore leave" if money >= 1500:
                  if money < 1500:
                      show girl1 normal at right
-                     e "沒錢放假遊玩囉"
+                     e "We can't afford shore leave."
                      hide girl1 normal
                  else:
                      python:
@@ -408,10 +408,10 @@ label onp:
                          hp = 100
                      " HP = [hp], MONEY = [money] (-1500)"
                  jump onp
-             "購買經營權" if pbuy == False:
+             "Buy operating rights" if pbuy == False:
                  if money < pmoney:
                      show girl1 sad at right
-                     e "沒錢買囉"
+                     e "We can't afford that purchase."
                      hide girl1 sad
                  elif pbuy:
                      pass #shouldn't execute
@@ -421,15 +421,15 @@ label onp:
                          pmoney_t = pmoney // 20
                          add_money += pmoney_t                         
                          pbuy = True
-                     " MONEY = [money] (-[pmoney]), 資產 = [add_money] (+[pmoney_t])"
+                     " MONEY = [money] (-[pmoney]), INCOME = [add_money] (+[pmoney_t])"
                  jump onp
-             "離開，航向宇宙" if power >= 500:
+             "Depart for space" if power >= 500:
                  $ power -= 500
                  " POWER = [power] (-500)"
                  $ store_oil = True
                  $ pbuy = False
                  jump major
-             "自爆" if power < 500:
+             "Self-destruct" if power < 500:
                  $ ship = 0
                  " SHIP = [ship]"
                  jump end
@@ -438,7 +438,7 @@ label random_bg:
     $ distance += 1
     $ r = renpy.random.choice([1, 2,3, 4, 5, 6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42])
     $money += add_money
-    $ sector_title = sector_records.get(r, ("深空事件", ""))[0]
+    $ sector_title = sector_records.get(r, ("Deep Space Encounter", ""))[0]
 
 label resolve_sector:
     
@@ -450,7 +450,7 @@ label resolve_sector:
     hide girl3 normal
     hide girl4 normal
     
-    " 資產收入，MONEY = [money] (+[add_money])"
+    " Operating income，MONEY = [money] (+[add_money])"
     if r == 1:
         scene bg p1
         with sector_dissolve
@@ -461,8 +461,8 @@ label resolve_sector:
         scene bg p3
         with sector_dissolve
         if first:
-            captain "發現地球，我們終於可以回家了！"
-            e "不是地球哦，這只是類地行星而以…"
+            captain "It's Earth! We can finally go home!"
+            e "That's not Earth. It's just a terrestrial planet..."
             $ first = False
     if r == 4:
         scene bg p4
@@ -498,12 +498,12 @@ label resolve_sector:
         scene bg casino
         with sector_dissolve
         show girl3 normal at right
-        s "恭喜您獲得參加星際賭局的資格！"
-        s "您將有機會贏得10000元，獲是輸掉10000元"
-        s "艦長，請問您要參加麼？"
+        s "Congratulations! You've qualified for an interstellar wager!"
+        s "You could win 10,000 credits... or lose 10,000."
+        s "Care to join, Captain?"
         hide girl3 normal
         menu:
-            "當然要參加":
+            "Count me in!":
                 $ i = renpy.random.choice([1,2])
                 if i == 1:
                     $ money += 10000
@@ -514,14 +514,14 @@ label resolve_sector:
                     if money < 0:
                         jump end
                 jump random_bg
-            "算了，下次吧":
+            "Maybe next time":
                 jump random_bg
     if r == 15:
         scene bg zerg
         play sound "audio/alert.wav"
         with (sector_dissolve if reduced_fx else alert_flash)
         show girl1 sad at right
-        e "大批異形來襲！"
+        e "A swarm of aliens is attacking!"
         hide girl1 sad
         $ i = renpy.random.choice([1,2])
         if i == 1:
@@ -533,12 +533,12 @@ label resolve_sector:
                 jump random_bg
         else :
             show girl1 happy at right
-            e "太好了，報告艦長，一切平安無事"
+            e "Good news, Captain. All clear!"
             hide girl1 happy
             jump random_bg
     if r == 16:
         show girl1 normal at right
-        e "最近物價上漲，開支大增了"
+        e "Prices have gone up. Our expenses have skyrocketed."
         hide girl1 normal
         $ i = renpy.random.choice([-2000,-1500,-1000,-500])
         $ money += i
@@ -549,7 +549,7 @@ label resolve_sector:
         jump random_bg
     if r == 17:
         show girl1 happy at right
-        e "有神祕人物，匯錢過來哦"
+        e "A mysterious benefactor has sent us some money."
         hide girl1 happy
         $ i = renpy.random.choice([2000,1500,1000,500])
         $ money += i
@@ -558,7 +558,7 @@ label resolve_sector:
         jump random_bg
     if r == 18:
         show girl1 sad
-        e "糟糕，能源槽遭撞擊破裂…"
+        e "Oh no! An impact ruptured our energy tank..."
         hide girl1 sad
         $ i = renpy.random.choice([-1000, -750, -500, -250])
         $ power += i
@@ -571,7 +571,7 @@ label resolve_sector:
         scene bg ac1
         with sector_dissolve
         show girl1 happy
-        e "收集到殘存在宇宙中的能源"
+        e "We've collected energy drifting through space."
         hide girl1 happy
         $  i = renpy.random.choice([1000, 750, 500, 250])
         $ power += i
@@ -582,7 +582,7 @@ label resolve_sector:
         scene bg ac3
         with sector_dissolve
         show girl3 normal at right
-        s "行經小行星帶"
+        s "We're passing through an asteroid belt."
         hide girl3 normal
         python:
             i = renpy.random.choice([0, -5, -10, -15])
@@ -590,7 +590,7 @@ label resolve_sector:
             mship = " SHIP = %d (%d)" % (ship, i)
         if i == 0:
             show girl3 normal
-            e "一切平安，艦長"
+            e "All clear, Captain."
             hide girl3 normal
         else:
             "[mship]"
@@ -602,51 +602,51 @@ label resolve_sector:
         with sector_dissolve
         if money < 5000 :
             $ ship += 5
-            e "發現廢棄的機具可供使用"
+            e "We've found some abandoned equipment we can salvage."
             " SHIP = [ship] (+5)"
         else :
-            e "現在有人在販賣太空艦体，請問要購買麼？ ( SHIP + 50, MONEY - 5000)"
+            e "Someone is selling hull sections. Shall we buy them? (SHIP +50, MONEY -5000)"
             menu:
-                "購買":
+                "Buy":
                     python:
                         money -= 5000
                         ship += 50
                     " SHIP = [ship] (+50), MONEY = [money] (-5000)"
-                "不買":
+                "Don't buy":
                     pass
         jump random_bg
     if r == 22:
         if money < 30000 and first_r24 == False:
             show girl1 happy
-            e "協助捕捉宇宙金融Hacker，獲得大筆獎金"
+            e "We've earned a hefty reward for helping catch an interstellar financial hacker."
             hide girl1 happy
             $ money += 20000
             " MONEY = [money] (+20000)"
         elif money < 30000:
             show girl1 happy at right
-            e "稅務局退稅回來"
+            e "The tax office has sent us a refund."
             hide girl1 happy
             $ money += 2000
             " MONEY = [money] (+2000)"
         else:
             show girl3 normal at right
-            s "艦長您要花30000元加強[shipname]麼？這將使得[shipname]煥然一新哦。"
+            s "Captain, shall we spend 30,000 credits upgrading the [shipname]? She'll be as good as new."
             menu:
-                "是":
+                "Yes":
                     python:
                         ship += 150
                         money -= 30000
                     " MONEY = [money] (-30000), SHIP = [ship] (+150) "
-                "否":
+                "No":
                     pass
         jump random_bg
     if r == 23:
         if first_r23:
             show girl1 sad at right
-            e "真擔心有一天異形蟲王會找上來…"
-            captain "異形蟲王…那是啥？"
+            e "I'm worried the Alien Overlord might come after us someday..."
+            captain "The Alien Overlord? What's that?"
             show girl4 normal at left
-            j "異形蟲王是異形中的王，能毀滅宇宙中的任何東西。"
+            j "The Alien Overlord rules the aliens. It can destroy anything in the universe."
             hide girl1 sad
             hide girl4 normal
             $ first_r23 = False
@@ -656,7 +656,7 @@ label resolve_sector:
             play sound "audio/alert.wav"
             with (sector_dissolve if reduced_fx else alert_flash)
             show girl1 sad at right
-            e "異形蟲王來襲！"
+            e "The Alien Overlord is attacking!"
             $ i = renpy.random.choice([1,2])
             hide girl1 sad
             if i == 1:
@@ -673,17 +673,17 @@ label resolve_sector:
     if r == 24:
         if first_r24:
             show girl1 sad at left
-            e "萬一哪天遭到宇宙金融Hacker入侵，那就慘了…"
-            captain "啥是宇宙金融Hacker呢？聽起來很厲害…"
+            e "We'd be in serious trouble if an interstellar financial hacker broke into our systems..."
+            captain "An interstellar financial hacker? Sounds formidable. What do they do?"
             show girl4 normal at right
-            j "宇宙金融Hacker是專門破解金融密碼的人，被入侵的人，會被盜走一大筆錢和留下一堆帳要繳。"
+            j "They specialize in cracking financial security. They steal a fortune from their victims and leave them with a mountain of bills."
             hide girl1 sad
             hide girl4 normal
             $ first_r24 = False
             jump random_bg
         else:
             show girl1 sad
-            e "不好了，我們遭到宇宙金融Hacker入侵"
+            e "Bad news! An interstellar financial hacker has breached our systems!"
             hide girl1 sad
             $ i = renpy.random.choice([1,2])
             if i == 1:
@@ -700,11 +700,11 @@ label resolve_sector:
     if r == 25:
         if first_r25:
             show girl1 sad at right
-            e "艦長，您知不知道，宇宙間存在著黑洞?"
-            captain "有聽說，不過不是很了…"
+            e "Captain, have you heard of black holes?"
+            captain "I've heard of them, but I don't know much about them..."
             show girl4 normal at left
-            j "一旦越過黑洞的事件視界，連光也無法逃出；但在足夠遠的地方，仍能有穩定軌道。"
-            j "我們必須留在安全距離，別把發光的吸積盤誤認為黑洞本身。"
+            j "Beyond a black hole's event horizon, even light cannot escape. Far enough away, though, stable orbits are possible."
+            j "We must keep a safe distance. Don't mistake the glowing accretion disk for the black hole itself."
             hide girl1 sad
             hide girl4 normal
             $ first_r25 = False
@@ -714,8 +714,8 @@ label resolve_sector:
             play sound "audio/alert.wav"
             with (sector_dissolve if reduced_fx else alert_flash)
             show girl1 sad at right
-            e "緊急事件！[shipname]偏離安全軌道，正在接近黑洞；我們還在事件視界外，立刻啟動脫離推進！"
-            s "鎖定逃逸航向！這次必須消耗大量能源，所有人繫緊安全帶。"
+            e "Emergency! The [shipname] is drifting toward the black hole! We're still outside the event horizon. Fire the escape thrusters!"
+            s "Escape course locked! This will take a lot of power. Everyone, strap in!"
             hide girl1 sad
             $ i = renpy.random.choice([1,2])
             if i == 1:
@@ -783,22 +783,22 @@ label resolve_sector:
     jump find_star
     
 label kitchen:
-    m "太空衣的補水接頭已消毒。等艙內氣壓穩定，再打開面罩吃飯；今天也要平安返航。"
+    m "Your suit's drinking port is sanitized. Wait for cabin pressure to stabilize before opening your visor to eat. Let's get home safely."
     show girl2 normal at right
     # if money less than 200 go out
     if money < 200:
-        m '今天沒錢開動哦'
+        m 'We can\'t afford a meal today.'
         hide girl2 normal
         jump onp
     python:
-        eat_time = renpy.random.choice(['早上', '中午', '晚上'])
+        eat_time = renpy.random.choice(['breakfast', 'lunch', 'dinner'])
         food = Random_Food()
-        m1 = '今天%s做的%s，艦長您喜歡吃麼？'  % (eat_time, food)  
-        m2 = '艦長您好，還滿意今天%s做的%s麼？' % (eat_time, food)
+        m1 = 'For %s today, I made %s. Do you like it, Captain?'  % (eat_time, food)
+        m2 = 'Captain, how was %s? Did you enjoy the %s?' % (eat_time, food)
         msay = renpy.random.choice([m1,m2])
     m '[msay]'
     menu:
-        "做的好吃，真是難得的美味":
+        "Delicious! A real treat.":
             python:
                 money -= 200
                 if hp < 100:
@@ -806,12 +806,12 @@ label kitchen:
                     hp += 20
                 else:
                     add_hp = False
-            m "謝謝"
+            m "Thank you!"
             if add_hp:
                 " HP = [hp] (+20), MONEY = [money] (-200)"
             else:
                 " HP = [hp] (+0), MONEY = [money] (-200)"
-        "這是傳說中的宇宙十大垃圾食物麼？":
+        "Is this one of the ten worst dishes in the universe?":
             python:
                 money -= 200
                 i = renpy.random.choice([1,2])       
@@ -822,14 +822,14 @@ label kitchen:
                         add_hp = True
                     else:
                         add_hp = False
-                m "我會改進的，艦長"
+                m "I'll do better next time, Captain."
                 if add_hp:
                     " HP = [hp] (+60), MONEY = [money] (-200)"
                 else:
                      " HP = [hp] (+0), MONEY = [money] (-200)"
             elif i == 2:
                 $ hp -= 60
-                m "艦長，您在瞎說什麼？？？"
+                m "Captain, what on earth are you talking about?!"
                 " HP = [hp] (-60), MONEY = [money] (-200)"
     hide girl2 normal
     jump onp
@@ -838,7 +838,7 @@ label special:
     jump send_detective
 
 label send_detective:
-    "把一位船員拖曳到右側的地球，送她登上救生艙。這個決定，會成為最後的航行紀錄。"
+    "Drag a crewmate to Earth on the right to put her aboard the escape pod. Your choice will be the final entry in the ship's log."
     call screen send_detective_screen
-    captain "決定送[detective]回[earth]"
+    captain "I've decided to send [detective] back to [earth]."
     jump end

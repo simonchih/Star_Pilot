@@ -1,4 +1,4 @@
-﻿Ren'Py 8.5.3.26051504 lint report, generated at: Fri Sep 25 20:13:24 2026
+﻿Ren'Py 8.5.3.26051504 lint report, generated at: Sat Sep 26 06:38:56 2026
 
 
 Obsolete Image Manipulators:
@@ -14,8 +14,8 @@ It is advised to set config.check_conflicting_properties to True.
 
 Statistics:
 
-The game contains 124 dialogue blocks, containing 278 words and 2,691
-characters, for an average of 2.2 words and 22 characters per block.
+The game contains 124 dialogue blocks, containing 1,045 words and 6,202
+characters, for an average of 8.4 words and 50 characters per block.
 
 The game contains 10 menus, 50 images, and 16 screens.
 

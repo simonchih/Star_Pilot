@@ -18,7 +18,7 @@ testcase migration_smoke:
     keysym "K_RETURN"
     advance until screen "choice"
     assert eval (iname == "Simon" and hp == 80)
-    click "去艦長室"
+    click "Go to the captain's quarters"
     advance until screen "choice"
     run ShowMenu("save")
     assert screen "save"
